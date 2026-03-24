@@ -1,7 +1,9 @@
 ## Agent Encode Open Research
 
+We want agent to understand where it is on the map, read the actual map etc. Investigate PointCloud to understand how far it is from an obstacle etc.
+
 It's easy to encode something somehow, but we need strict evals to validate agent understanding.
-Two pronged approach here 
+Two pronged approach to agent-encode in general:
 
 1. agent just understands the data that was sent to it (we prefer this ofc)
 2. agent accesses an easy to inspect object (egocentric PointCloud2) and then uses python repl to investigate it
