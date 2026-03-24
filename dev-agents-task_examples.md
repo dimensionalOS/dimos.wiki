@@ -1,9 +1,10 @@
-## go around that car take 300 photos of it, assemble a 3d video of it
+PY API with more details: https://github.com/dimensionalOS/dimos/issues/1636
 
-### semantic mem search for a car + nav + some trigonometry
+---
 
-## go around that car in front of you
+- **Go around that car, take 300 photos of it, assemble a 3D video of it**
+  - Semantic mem search for a car + nav + some trigonometry
 
-VLM query of cam view? some loop, walk until 1 m away from obstacle?
-
-function call? walk_towards_bounding_box_until_you_reach_obstacle?
+- **Go around that car in front of you**
+  - VLM query of cam view? Some loop, walk until 1 m away from obstacle?
+  - Function call? `walk_towards_bounding_box_until_you_reach_obstacle`?
