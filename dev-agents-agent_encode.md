@@ -3,8 +3,8 @@
 It's easy to encode something somehow, but we need strict evals to validate agent understanding.
 Two pronged approach here 
 
-1. agent just understands the data that was sent to it.
-2. agent accesses an easy to inspect object (PointCloud2) and then uses python repl to investigate it
+1. agent just understands the data that was sent to it (we prefer this ofc)
+2. agent accesses an easy to inspect object (egocentric PointCloud2) and then uses python repl to investigate it
 
 - **Good example**
   - good example of a natural agent encode would be audio transcription
