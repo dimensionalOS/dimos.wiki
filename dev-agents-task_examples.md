@@ -16,3 +16,4 @@ PY API with more details: https://github.com/dimensionalOS/dimos/issues/1636
 
 - **Security Demo without Patrol OR detect->follow module**
   - potentially very simple rxpy stream, like walk forward, ping pong around the walls, detect -> cmd_vel to direction
+
