@@ -8,8 +8,8 @@ Two pronged approach to agent-encode in general:
 1. agent just understands the data that was sent to it (we prefer this ofc)
 2. agent accesses an easy to inspect object (egocentric PointCloud2) and then uses python repl to investigate it
 
-- **Good example**
-  - good example of a natural agent encode would be audio transcription
+- **Audio agent_encode**
+  - good example of a natural agent encode would be audio transcription, or average ambient audio, or audio histogram pushed to an agent
 
 - **How can we encode flat map for an agent to understand?**
   - someone worked on this for maps (without success but good convo to understand our eval considerations https://github.com/dimensionalOS/dimos/pull/822)
