@@ -22,3 +22,4 @@ Two pronged approach to agent-encode in general:
 - **How can we encode a pointcloud for an agent to understand?**
   - egocentric probably very important.
   - how good is agent at using py repl to investigate a PointCloud2? 
+  - is there something we can send to an agent in which it immediately understands "ah this is a pointcloud of a chair obviously"
