@@ -1,5 +1,7 @@
 ## Agent Encode Open Research
 
+it's easy to encode something somehow, but we need strict evals to validate agent understanidng
+
 - **How can we encode flat map for an agent to understand?**
   - someone worked on this for maps (without success but good convo to understand our eval considerations https://github.com/dimensionalOS/dimos/pull/822)
   - how many rooms there are?
