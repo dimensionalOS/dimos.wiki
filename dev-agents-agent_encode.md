@@ -1,6 +1,13 @@
 ## Agent Encode Open Research
 
-it's easy to encode something somehow, but we need strict evals to validate agent understanidng
+It's easy to encode something somehow, but we need strict evals to validate agent understanding.
+Two pronged approach here 
+
+1. agent just understands the data that was sent to it.
+2. agent accesses an easy to inspect object (PointCloud2) and then uses python repl to investigate it
+
+- **Good example**
+  - good example of a natural agent encode would be audio transcription
 
 - **How can we encode flat map for an agent to understand?**
   - someone worked on this for maps (without success but good convo to understand our eval considerations https://github.com/dimensionalOS/dimos/pull/822)
