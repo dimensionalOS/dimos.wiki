@@ -11,3 +11,7 @@ PY API with more details: https://github.com/dimensionalOS/dimos/issues/1636
 
 - **Go sit beside a couch pls**
   - how does this work at all? some spatial understanding, access to map? need to define "beside" Pose
+
+- **Security Demo with only Patrol module hardcoded**
+
+- **Security Demo without Patrol OR detect->follow module**
