@@ -8,6 +8,9 @@ Two pronged approach to agent-encode in general:
 1. agent just understands the data that was sent to it (we prefer this ofc)
 2. agent accesses an easy to inspect object (egocentric PointCloud2) and then uses python repl to investigate it
 
+- **check those projects when claude plays like stardew valley, zelda etc**
+  - how are they encoding?
+
 - **Audio agent_encode**
   - good example of a natural agent encode would be audio transcription, or average ambient audio Volume, or audio histogram pushed to an agent
 
