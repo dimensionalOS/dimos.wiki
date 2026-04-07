@@ -26,9 +26,6 @@ GPL and stuff - separate repos for now (5)
 - TODO https://github.com/dimensionalOS/dimos/issues/1752
 
 **Paul**
-- DONE Ivan plz review security thing!
-- DONE Antim labs tests testing (there was some lidar flakyness)
-- DONE Dynamic starting of modules 
 - PR Restaring modules - for agent editing?
 
 - TODO Python lifecycle API chat
