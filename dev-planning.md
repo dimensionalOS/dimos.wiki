@@ -1,9 +1,7 @@
 # Next week deliveries
 
 **Mustafa**
-- Mustafa galaxia (trajectory opportunistic, maybe)
-- Some video let's check
-- TODO - manipulation misc stuff
+- TODO - manipulation/galaxia stuff
 - TODO - downprioritized trajectory stuff
          (Mustafa can ask Ruthwik to solve specific tasks if there is a way to help)
 
