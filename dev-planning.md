@@ -7,9 +7,9 @@
 
 **Jeff**
 GPL and stuff - separate repos for now (5)
-- DELAY - Reasonable verification if native ros nav works (give us videos :D)
-- TODO - Big review cycle
-- TODO - Native rebuild PR (Ivan reviews)
+- CARRY OVER - Reasonable verification if native ros nav works (give us videos :D)
+- TODO - Native nav review cycle
+- TODO - Native modules rebuild PR (Ivan reviews)
 - TODO - Viewer PR
 
 - DEPRIORITIZED investigate nonros ros transport (if possible)
@@ -36,12 +36,11 @@ GPL and stuff - separate repos for now (5)
 - TODO make CI faster? :D
 
 **Stash**
-- TODO Mac test fixes - don't supress, just ignore
+- CARRY OVER Mac test fixes - don't supress, just ignore
 - DELAY test security demo
 - DELETE Py api
 
 **Ivan**
-- Rewrote config
 - TODO good objectdb that actually works
 - TODO minority report stuff
 
