@@ -2,78 +2,67 @@
 
 **Mustafa**
 - Mustafa galaxia (trajectory opportunistic, maybe)
+- Some video let's check
+- TODO - manipulation misc stuff
+- TODO - downprioritized trajectory stuff
+         (Mustafa can ask Ruthwik to solve specific tasks if there is a way to help)
 
 **Jeff**
-- reasonable verification if native ros nav works
-- merge native ros nav
-- investigate nonros ros transport (if possible)
+GPL and stuff - separate repos for now (5)
+- DELAY - Reasonable verification if native ros nav works (give us videos :D)
+- TODO - Big review cycle
+- TODO - Native rebuild PR (Ivan reviews)
+- TODO - Viewer PR
+
+- DEPRIORITIZED investigate nonros ros transport (if possible)
 
 **Ruthwik** 
-- Rerun backpressure issue 
+- TODO need to talk to rerun people how to deal with large amounts of data coming in - we should measure buffer filling on their end (to throttle on ours) - they will let us know (plz link the thread so we can follow)
+
+- Rerun backpressure issue
   potentially reproduce the issue by writing a small script 
   that emits a large number of messages in short time, reproduce mem overflow
-  
-- Maybe trajectory
-- Other small stuff around go2
 
+- TODO https://github.com/dimensionalOS/dimos/issues/1752
 
 **Paul**
-- Ivan plz review security thing!
-- Antim labs tests testing (there was some lidar flakyness)
-- Starting modules, restaring modules - for agent editing?
+- DONE Ivan plz review security thing!
+- DONE Antim labs tests testing (there was some lidar flakyness)
+- DONE Dynamic starting of modules 
+- PR Restaring modules - for agent editing?
+
+- TODO Python lifecycle API chat
+- TODO Python general API chat
+  - calling skills
+  - calling RPC calls
+  - direct streams 
+  - memory2 queries (maybe)
+  - play with actual demos (maybe) people help us write scenarios
+- TODO make CI faster? :D
 
 **Stash**
-- mac test fixes - don't supress, just ignore
-- test security demo
-- Py api
+- TODO Mac test fixes - don't supress, just ignore
+- DELAY test security demo
+- DELETE Py api
 
 **Ivan**
-- Review py API
-- Antim labs demo
-- Mem meeting tomorrow
+- Rewrote config
+- TODO good objectdb that actually works
+- TODO minority report stuff
 
-# Deliveries
+**Sam**
+- TODO replay
+- TODO SHM rewrite later (we can decide if we care)
 
-**Paul**
-- Tool streaming https://github.com/dimensionalOS/dimos/pull/1713 OPEN
-- Repl https://github.com/dimensionalOS/dimos/pull/1665/ OPEN
-- Disabling Modules https://github.com/dimensionalOS/dimos/pull/1707 MERGED
-- Remove RPC linking https://github.com/dimensionalOS/dimos/pull/1696 MERGED
-- Get Module by name (bugfix) https://github.com/dimensionalOS/dimos/pull/1689 MERGED
-- Remove non-MCP agent https://github.com/dimensionalOS/dimos/pull/1657 MERGED
-
-Security module waiting for me!
-
-**Mustafa**
-- Unified Robotconfig (Manipulation) https://github.com/dimensionalOS/dimos/pull/1699 MERGED
-- Manipulation demo https://github.com/dimensionalOS/dimos/pull/1656 MERGED
-
-**Jeff**
-- Threading var proposal https://github.com/dimensionalOS/dimos/pull/1663/ OPEN
-- Unity sim test fixes https://github.com/dimensionalOS/dimos/pull/1681 MERGED
-- Autoconf fix https://github.com/dimensionalOS/dimos/pull/1647 MERGED
-- ROS nav fix https://github.com/dimensionalOS/dimos/pull/1717 OPEN
-- Rerun shared memory topics (MacOS fix) https://github.com/dimensionalOS/dimos/pull/1716 OPEN
-- Twitch support https://github.com/dimensionalOS/dimos/pull/1715 OPEN
-
-**Ruthwik**
-- Rerun bg stuff https://github.com/dimensionalOS/dimos/pull/1690 MERGED
-- Rerun graph stuff https://github.com/dimensionalOS/dimos/pull/1705 MERGED
-- Mujoco for manip https://github.com/dimensionalOS/dimos/pull/1639 MERGED
-- Rerun grid height fix https://github.com/dimensionalOS/dimos/pull/1714 MERGED
-- MujocoCamera module for sim perception https://github.com/dimensionalOS/dimos/pull/1694 OPEN
-
-**Stash**
-- Mac tests fixes (issue with this) https://github.com/dimensionalOS/dimos/pull/1688 OPEN
-- PY API proposal https://github.com/dimensionalOS/dimos/pull/1709 CLOSED (Ivan to review)
-
+# Other
+- Native docker issue
+- RPC timeout issue
 # Tech Threads Overview
 
 ## Galaxia
 
 - Integrating bimanual robot, Mustafa visiting their office
 - Bimanal manip structural changes
-- 
 
 ## DimOS Nav — Jeff/Bona
 
@@ -84,7 +73,7 @@ Issue: https://github.com/dimensionalOS/dimos/issues/1651
   - Offers a global map + loop closure
   - How do we loop close on this? TBD
 - **Loop closure** — TBD
-- **Data structure** — paper above covers this
+- **Data structure** — paper above covers this - update - it doesn't, structure TBD
 - **Store/Load — Global map coordinate anchor** — TBD
 
 ---
