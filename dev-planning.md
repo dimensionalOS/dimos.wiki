@@ -53,7 +53,7 @@ GPL and stuff - separate repos for now (5)
 - RPC timeout issue
 # Tech Threads Overview
 
-## Galaxia
+## XXXXXX
 
 - Integrating bimanual robot, Mustafa visiting their office
 - Bimanal manip structural changes
