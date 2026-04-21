@@ -1,81 +1,37 @@
-# Next week deliveries
-
-**Mustafa**
-- TODO - manipulation/galaxia stuff
-- TODO - downprioritized trajectory stuff
-         (Mustafa can ask Ruthwik to solve specific tasks if there is a way to help)
 
 **Jeff**
-GPL and stuff - separate repos for now (5)
-- CARRY OVER - Reasonable verification if native ros nav works (give us videos :D)
-- TODO - Native nav review cycle
-- TODO - Native modules rebuild PR (Ivan reviews)
-- TODO - Viewer PR
+- TODO bona + jeff
+- TODO review on call
+- TODO map loading / saving 
+  (how do frame_ids work here, once you relocalize, which frame is jumping)
 
-- DEPRIORITIZED investigate nonros ros transport (if possible)
-
-**Ruthwik** 
-- TODO need to talk to rerun people how to deal with large amounts of data coming in - we should measure buffer filling on their end (to throttle on ours) - they will let us know (plz link the thread so we can follow)
-
-- Rerun backpressure issue
-  potentially reproduce the issue by writing a small script 
-  that emits a large number of messages in short time, reproduce mem overflow
-
-- TODO https://github.com/dimensionalOS/dimos/issues/1752
+**Mustafa**
+- TODO trajectory controller (path following, series of poses, precision overlay)
+- TODO galaxia integration wrap
+- TODO open arm :o
 
 **Paul**
-- PR Restaring modules - for agent editing?
+- DONE py API
+- REVIEW tool streaming
+- TODO antim labs
+- TODO mem2 integration
 
-- TODO Python lifecycle API chat
-- TODO Python general API chat
-  - calling skills
-  - calling RPC calls
-  - direct streams 
-  - memory2 queries (maybe)
-  - play with actual demos (maybe) people help us write scenarios
-- TODO make CI faster? :D
+**Ruthwik**
+- DONE rerun <3
+- DONE angry go2 mode (sdk/webrtc) - how do we switch modes?
+  Config setting for default mode, RPC to switch modes
+  GO2 sdk speed limit?
+- TODO trajectory controller evals
+- TODO "vla stuff" - let's discuss
 
-**Stash**
-- CARRY OVER Mac test fixes - don't supress, just ignore
-- DELAY test security demo
-- DELETE Py api
+**Andrew**
+- DONE native modules rewrite (feeding configs)
+- DONE dtop child process fixes
 
 **Ivan**
-- TODO good objectdb that actually works
-- TODO minority report stuff
+- TODO reviews
+- TODO logistics
 
-**Sam**
-- TODO replay
-- TODO SHM rewrite later (we can decide if we care)
-
-# Other
-- Native docker issue
-- RPC timeout issue
-# Tech Threads Overview
-
-## XXXXXX
-
-- Integrating bimanual robot, Mustafa visiting their office
-- Bimanal manip structural changes
-
-## DimOS Nav — Jeff/Bona
-
-Issue: https://github.com/dimensionalOS/dimos/issues/1651
-
-- **Clearing** — Real-time 3D Reconstruction at Scale using Voxel Hashing
-  - Paper: https://graphics.stanford.edu/~niessner/papers/2013/4hashing/niessner2013hashing.pdf
-  - Offers a global map + loop closure
-  - How do we loop close on this? TBD
-- **Loop closure** — TBD
-- **Data structure** — paper above covers this - update - it doesn't, structure TBD
-- **Store/Load — Global map coordinate anchor** — TBD
-
----
-
-## ROS Docker Nav (priority — merge first)
-
-- Stash + Mustafa: check if it works the same way without docker, merge if OK
-- Docker PR: get it ready for review
 
 ---
 
