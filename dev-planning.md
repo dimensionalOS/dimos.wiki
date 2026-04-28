@@ -1,37 +1,49 @@
 
+
+**Pim** ACT end of May grabbing boxes off tables
+- TODO Pointing G1
+
+```python
+g1.point_to(PoseStamped)
+```
+
+- groot policy
+- G1 
+
+**Ivan**
+- TODO release notes for stash TODAY
+- TODO dev -> main/master
+- TODO mem2 second pass on docs
+- TODO REVIEW tool streaming
+- TODO review antim labs sim, record something 
+- TODO agents review - mem2 integration, module writing?
+
 **Jeff**
-- TODO bona + jeff
-- TODO review on call
-- TODO map loading / saving 
+- TODO - merge! nav, hoping by end of Tue
+- TODO map loading / saving follow up meeting on nav 
   (how do frame_ids work here, once you relocalize, which frame is jumping)
 
 **Mustafa**
-- TODO trajectory controller (path following, series of poses, precision overlay)
-- TODO galaxia integration wrap
-- TODO open arm :o
+- TODO - share with Ivan to test on live go2
+- TODO - benchmarks - share with Ivan
+- TODO - trajectory controller work
+- TODO galaxia integration work - visiting them again
+- DONE open arm
 
 **Paul**
 - DONE py API
-- REVIEW tool streaming
-- TODO antim labs
-- TODO mem2 integration
+- TODO async modules, RPC?
+- TODO antim labs CI issue?
+- TODO agents review - mem2 integration, module writing?
 
 **Ruthwik**
 - DONE rerun <3
-- DONE angry go2 mode (sdk/webrtc) - how do we switch modes?
-  Config setting for default mode, RPC to switch modes
-  GO2 sdk speed limit?
-- TODO trajectory controller evals
-- TODO "vla stuff" - let's discuss
+- DONE GO2 speed limit is 2.5 now
+- TODO "vla stuff" - write spec - mustafa plans/review - we sync when ready wrt mem2
+- TODO memory2 tron cyberpunk matrix solve crimes - maybe put in `experimental/`
 
 **Andrew**
-- DONE native modules rewrite (feeding configs)
-- DONE dtop child process fixes
-
-**Ivan**
-- TODO reviews
-- TODO logistics
-
+??
 
 ---
 
