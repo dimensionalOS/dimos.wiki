@@ -1,4 +1,4 @@
-# In Progress PRs
+# Which PRs will be ready to merge
 
 | | Author | PR | Description | Size | Opened | Last Commit |
 |---|---|---|---|---|---|---|
