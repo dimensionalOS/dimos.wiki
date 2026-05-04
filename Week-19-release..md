@@ -2,7 +2,7 @@
 
 | | Author | PR | Description | Size | Opened | Last Commit |
 |---|---|---|---|---|---|---|
-| ✅❌ | aclauer | [#1880 Show child process cpu usage in dtop](https://github.com/dimensionalOS/dimos/pull/1880) | dtop only shows CPU usage for Python workers spawned by DimOS; native child processes are invisible. Adds recursive child PID tracking, a `--log` flag, and a `dtop-plot` tool for visualizing CPU stats. | +248/-21 | 2026-04-18 | 2026-05-03 |
+| ✅ | aclauer | [#1880 Show child process cpu usage in dtop](https://github.com/dimensionalOS/dimos/pull/1880) | dtop only shows CPU usage for Python workers spawned by DimOS; native child processes are invisible. Adds recursive child PID tracking, a `--log` flag, and a `dtop-plot` tool for visualizing CPU stats. | +248/-21 | 2026-04-18 | 2026-05-03 |
 | ✅❌ | admenon1 | [#1370 Feature: Trajectory Controller(s)](https://github.com/dimensionalOS/dimos/pull/1370) | Replaces the P/PD controller for Unitree with a formal high-frequency control stack to eliminate oscillations and overshoots at higher speeds. | +1578/-4 | 2026-02-26 | 2026-03-01 |
 | ✅❌ | adob | [#1911 feat(a750): initial A-750 robot support and blueprint](https://github.com/dimensionalOS/dimos/pull/1911) | Implements initial support for the A-750 robotic arm, including connection module and blueprint registration. | +550/-20 | 2026-04-24 | 2026-05-02 |
 | ✅❌ | aphexcx | [#1768 feat: Deep Robotics M20 autonomous navigation support](https://github.com/dimensionalOS/dimos/pull/1768) | Adds full Deep Robotics M20 quadruped support with RTSP camera, UDP velocity control, dead-reckoning + ROS2 odometry, and autonomous navigation via ARISE SLAM in Docker. | +244293/-9692 | 2026-04-10 | 2026-04-03 |
