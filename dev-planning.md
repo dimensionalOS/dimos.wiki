@@ -12,6 +12,13 @@ g1.point_to(PoseStamped)
 
 - ... sim work (we want to load textured meshes) 
 
+**Sam**
+- TODO 90% of tests running in GH runner. External PRs can run against these and parellise.
+- TODO Linter also running on GH runner.
+- TODO Self hosted runner only runs remaining (currently 140) tests which need ROS, LFS or something similar. Only runs on internal PRs.
+- TODO Tightening up security of the workflows.
+- TODO deps split (base very light, no torch dep)
+
 **Ivan**
 - DONE release notes for stash TODAY
 - DONE agents review - mem2 integration, module writing?
