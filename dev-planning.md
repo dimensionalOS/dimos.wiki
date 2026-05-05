@@ -1,49 +1,61 @@
 
+**all** wednesday
+- TODO release dev -> main/master
 
 **Pim** ACT end of May grabbing boxes off tables
+- TODO Groot policy
 - TODO Pointing G1
 
 ```python
 g1.point_to(PoseStamped)
 ```
 
-- groot policy
-- G1 
+- ... sim work (we want to load textured meshes) 
 
 **Ivan**
-- TODO release notes for stash TODAY
-- TODO dev -> main/master
-- TODO mem2 second pass on docs
-- TODO REVIEW tool streaming
-- TODO review antim labs sim, record something 
-- TODO agents review - mem2 integration, module writing?
+- DONE release notes for stash TODAY
+- DONE agents review - mem2 integration, module writing?
+- DONE REVIEW tool streaming
+
+- TODO MEET review antim labs sim, record something 
+- TODO MEET on agents stash
+- TODO MEET licencing daemon / installer 
+- TODO MEET on drones, multi-body blueprint
+- TODO MEET figure out nav project + bona, make a roadmap 6 weeks to POC
+- TODO MEET on precision vs speed control spec
+- TOOD MEET on VLA stuff
+
+- trajectory stuff with Mustafa
+- mid360 fancy global nav 
 
 **Jeff**
-- TODO - merge! nav, hoping by end of Tue
-- TODO map loading / saving follow up meeting on nav 
-  (how do frame_ids work here, once you relocalize, which frame is jumping)
+- TODO merge, nav hoping by end of Tue
+- TODO MEET figure out nav project + bona, make a roadmap 6 weeks to POC
 
 **Mustafa**
-- TODO - share with Ivan to test on live go2
-- TODO - benchmarks - share with Ivan
-- TODO - trajectory controller work
-- TODO galaxia integration work - visiting them again
-- DONE open arm
+- DONE - benchmarks - share with Ivan
+- TODO - setup jetson go2
+- TODO - merge robot modeling/benchmark module
+- TODO - MEET on precision vs speed control
+- TODO - galaxia integration work - visiting them again
+
+.. backpack, charging
 
 **Paul**
-- DONE py API
-- TODO async modules, RPC?
-- TODO antim labs CI issue?
-- TODO agents review - mem2 integration, module writing?
+- TODO MEET extracting connections to separate modules
+- TODO Antim labs feedback with Ivan
+- TODO Agents review - mem2 integration, module writing?
 
 **Ruthwik**
-- DONE rerun <3
-- DONE GO2 speed limit is 2.5 now
-- TODO "vla stuff" - write spec - mustafa plans/review - we sync when ready wrt mem2
-- TODO memory2 tron cyberpunk matrix solve crimes - maybe put in `experimental/`
+- MEET on VLA stuff
+- DONE mac issues
 
 **Andrew**
-??
+- DONE dtop multiprocess
+- TODO explore dimos, play, eval jetson + go2
+
+**Ezen**
+- MEET on drones, blueprint
 
 ---
 
