@@ -1,73 +1,122 @@
-# Which PRs will be ready to merge
+<div align="center"><img width="1000" alt="banner_bordered_trimmed" src="https://github.com/user-attachments/assets/64f13b39-da06-4f58-add0-cfc44f04db4e" /></div>
 
-| | Author | PR | Description | Size | Opened | Last Commit |
-|---|---|---|---|---|---|---|
-| ✅ | aclauer | [#1880 Show child process cpu usage in dtop](https://github.com/dimensionalOS/dimos/pull/1880) | dtop only shows CPU usage for Python workers spawned by DimOS; native child processes are invisible. Adds recursive child PID tracking, a `--log` flag, and a `dtop-plot` tool for visualizing CPU stats. | +248/-21 | 2026-04-18 | 2026-05-03 |
-| ❌ | admenon1 | [#1370 Feature: Trajectory Controller(s)](https://github.com/dimensionalOS/dimos/pull/1370) | Replaces the P/PD controller for Unitree with a formal high-frequency control stack to eliminate oscillations and overshoots at higher speeds. | +1578/-4 | 2026-02-26 | 2026-03-01 |
-| ❌ | adob | [#1911 feat(a750): initial A-750 robot support and blueprint](https://github.com/dimensionalOS/dimos/pull/1911) | Implements initial support for the A-750 robotic arm, including connection module and blueprint registration. | +550/-20 | 2026-04-24 | 2026-05-02 |
-| ❌ | aphexcx | [#1768 feat: Deep Robotics M20 autonomous navigation support](https://github.com/dimensionalOS/dimos/pull/1768) | Adds full Deep Robotics M20 quadruped support with RTSP camera, UDP velocity control, dead-reckoning + ROS2 odometry, and autonomous navigation via ARISE SLAM in Docker. | +244293/-9692 | 2026-04-10 | 2026-04-03 |
-| ❌ | aphexcx | [#1470 fix: command center socket.io auto-detect host](https://github.com/dimensionalOS/dimos/pull/1470) | Fixes the command center's Socket.IO connection being hardcoded to `ws://localhost:7779`, breaking remote access; now auto-detects the server host from the browser URL. | +132/-3 | 2026-03-07 | 2026-03-07 |
-| ❌ | ArhamKhurram | [#1577 feat(cli): implement dimos status table output and JSON support](https://github.com/dimensionalOS/dimos/pull/1577) | Extends `dimos status` to list multiple processes, adds machine-readable `--json` mode, and improves table formatting. | +91/-19 | 2026-03-16 | 2026-03-20 |
-| ✅ | bogwi | [#1906 Default to Zenoh transport on macOS and document replay workflow](https://github.com/dimensionalOS/dimos/pull/1906) | Carries forward the Zenoh transport integration from #1787 and fixes the remaining macOS Big Office replay gap; supersedes #1787. | +1348/-25 | 2026-04-23 | 2026-05-04 |
-| ✅ | bogwi | [#1884 Feat/1759 doc codeblocks ci](https://github.com/dimensionalOS/dimos/pull/1884) | Adds a CI mechanism to execute documentation code blocks with a script and workflow; skips code blocks not meant to be run. | +614/-228 | 2026-04-20 | 2026-05-04 |
-| ❌ | christiefhyang | [#1783 fix: rework navigation map into structural/live/planning layers](https://github.com/dimensionalOS/dimos/pull/1783) | Replaces the single static binary navigation map with a three-layer model (structural, live, planning) with confidence-based structural updates. | +288/-116 | 2026-04-13 | 2026-04-13 |
-| ❌ | christiefhyang | [#1554 feat: add Doom-style teleop control module](https://github.com/dimensionalOS/dimos/pull/1554) | Adds a robot-agnostic `DoomTeleop` module enabling WASD + mouse FPS-style control for both Unitree Go2 and G1. | +749/-0 | 2026-03-14 | 2026-04-13 |
-| ❌ | christiefhyang | [#1550 feat: keyboard mapping to velocity and pose via existing interfaces](https://github.com/dimensionalOS/dimos/pull/1550) | Adds keyboard-based velocity and relative pose control for the Unitree G1 using existing control/navigation interfaces, complementing the existing `KeyboardTeleop`. | +510/-0 | 2026-03-14 | 2026-03-14 |
-| ✅ | Dreamsorcerer | [#1889 Add codecov](https://github.com/dimensionalOS/dimos/pull/1889) | Integrates Codecov so coverage changes are visible in each PR. | +28/-14 | 2026-04-21 | 2026-05-04 |
-| ❌ | Dreamsorcerer | [#1901 Try splitting tests that don't need hosted runner](https://github.com/dimensionalOS/dimos/pull/1901) | Splits the CI test suite so lightweight tests run on standard runners instead of hosted runners, reducing CI cost. | +1881/-1395 | 2026-04-22 | 2026-05-01 |
-| ✅ | Dreamsorcerer | [#1888 Drop perception. Update docs.](https://github.com/dimensionalOS/dimos/pull/1888) | Removes heavyweight perception (torch, bitsandbytes) from the base install, keeping it as an optional extra. | +18/-48 | 2026-04-21 | 2026-04-24 |
-| ✅ | Dreamsorcerer | [#1538 Configure Dependabot](https://github.com/dimensionalOS/dimos/pull/1538) | Adds Dependabot configuration to keep pinned dependencies regularly updated and catch version-compatibility errors early. | +51/-0 | 2026-03-12 | 2026-04-22 |
-| ❌ | Dreamsorcerer | [#1877 Make whisper an optional extra with faster-whisper by default](https://github.com/dimensionalOS/dimos/pull/1877) | Replaces the default whisper (150 MB model, torch dependency) with faster-whisper (2 MB) and makes full whisper an optional extra. | +112/-14 | 2026-04-17 | 2026-04-21 |
-| ❌ | Dreamsorcerer | [#1708 Record replay](https://github.com/dimensionalOS/dimos/pull/1708) | Adds `RecordReplay` for recording and replaying selected module streams using the memory2 module, along with a recorder UI and app blueprints. | +1567/-49 | 2026-03-29 | 2026-04-21 |
-| ❌ | iamMihirT | [#1916 fix(agents): stabilize context memory CI](https://github.com/dimensionalOS/dimos/pull/1916) | Fixes CI failures in the agent context memory PR by wrapping memory ingest, assembly, and graph streaming in a `finally` block around `agent_idle` cleanup. | +6109/-21 | 2026-04-24 | 2026-04-24 |
-| ❌ | iamMihirT | [#1915 feat(agents): paged, multi-fidelity context memory for McpClient](https://github.com/dimensionalOS/dimos/pull/1915) | Replaces the unbounded `list[BaseMessage]` history in `McpClient` with a paged, multi-fidelity memory layer to keep assembled prompts within context limits. | +6301/-19 | 2026-04-24 | 2026-04-24 |
-| ❌ | jaswu51 | [#1963 feat(agent): persist and restore conversation history across runs](https://github.com/dimensionalOS/dimos/pull/1963) | Adds `session_store.py` to save/load agent `_history` as JSON under `~/.local/state/dimos/`, with `--restore-session` and `--no-restore` CLI flags; closes #1898. | +283/-0 | 2026-05-03 | 2026-05-03 |
-| ❌ | jeevanbhatta | [#1923 Feature/agent compaction 1899](https://github.com/dimensionalOS/dimos/pull/1923) | Adds automatic history compaction to `Agent` to prevent `TokenLimitExceeded` errors when long-running sessions exceed the LLM context window. | +180/-2 | 2026-04-28 | 2026-04-23 |
-| ❌ | jeff-hykin | [#1943 Jeff/fix/rconnect2 - revised](https://github.com/dimensionalOS/dimos/pull/1943) | Fixes a gRPC deadlock that broke dev, a host access issue, and an address printout issue. | +1679/-285 | 2026-04-30 | 2026-05-04 |
-| ❌ | jeff-hykin | [#1544 Dimensional Unified TUI `dio`](https://github.com/dimensionalOS/dimos/pull/1544) | Draft: adds a unified terminal UI (`dio`) for DimOS. | +6143/-351 | 2026-03-13 | 2026-04-28 |
-| ❌ | jeff-hykin | [#1879 feat(arduino): add ArduinoModule with full arduino sim and real arduino support](https://github.com/dimensionalOS/dimos/pull/1879) | Adds `ArduinoModule` with a full simulator and real hardware support; marked experimental. | +5279/-4 | 2026-04-18 | 2026-04-28 |
-| ❌ | jeff-hykin | [#1791 Jeff/fix/rosnav8](https://github.com/dimensionalOS/dimos/pull/1791) | Ongoing ROS navigation fixes, perpetually re-tested against hardware after upstream merges. | +15709/-6979 | 2026-04-16 | 2026-04-28 |
-| ❌ | jeff-hykin | [#1875 native module refinement](https://github.com/dimensionalOS/dimos/pull/1875) | Refines native module rebuild logic, logging, and keyboard interrupt handling. | +174/-115 | 2026-04-17 | 2026-04-24 |
-| ❌ | jeff-hykin | [#1663 Threading Utils (and fix for Native Module flakey test)](https://github.com/dimensionalOS/dimos/pull/1663) | Adds smart thread tooling with auto-cleanup to reduce flaky thread-lifecycle failures and bloat in modules. | +1729/-213 | 2026-03-25 | 2026-04-22 |
-| ❌ | jeff-hykin | [#1485 Jeff/feat/graph](https://github.com/dimensionalOS/dimos/pull/1485) | Draft: graph feature work-in-progress. | +1037/-3 | 2026-03-07 | 2026-04-22 |
-| ❌ | jeff-hykin | [#1907 Jeff/fix/mac configurator](https://github.com/dimensionalOS/dimos/pull/1907) | Fixes a macOS bug from #1789 caused by `>` instead of `>=`; includes test readability cleanup. | +75/-54 | 2026-04-23 | 2026-04-22 |
-| ❌ | jeff-hykin | [#1715 Twitch support](https://github.com/dimensionalOS/dimos/pull/1715) | Draft: adds Twitch integration so robots can be controlled by chat votes; voter dedup logic still being refined. | +2138/-2 | 2026-03-30 | 2026-04-21 |
-| ❌ | jeff-hykin | [#1716 Have rerun render shared memory topics (fix dev for MacOS)](https://github.com/dimensionalOS/dimos/pull/1716) | Draft: makes the Rerun bridge render shared-memory topics so camera images appear on macOS, where the current implementation silently drops them. | +115/-15 | 2026-03-30 | 2026-04-15 |
-| ❌ | jetsonearth | [#1719 docs: add Chinese (zh-CN) translations for README, AGENTS, and CLA](https://github.com/dimensionalOS/dimos/pull/1719) | Adds full Simplified Chinese translations of `README.md`, `AGENTS.md`, and `CLA.md`, plus a language switcher at the top of each English source file. | +747/-0 | 2026-03-31 | 2026-03-31 |
-| ❌ | jhengyilin | [#1908 feat(perception): monocular obstacle avoidance via optical flow](https://github.com/dimensionalOS/dimos/pull/1908) | Adds monocular obstacle avoidance using optical flow τ-estimation, requiring no depth sensor. | +412/-0 | 2026-04-23 | 2026-04-26 |
-| ❌ | jj7258 | [#1054 fix(docker): stable navigation build and automation](https://github.com/dimensionalOS/dimos/pull/1054) | Overhauls the navigation Docker build to be robust, automated, and HTTPS-compatible, resolving multiple runtime crashes and build failures. | +138/-100 | 2026-01-18 | 2026-01-22 |
-| ❌ | jlelong-berkeley | [#1667 feat(drone): add RoboMaster TT/Tello integration](https://github.com/dimensionalOS/dimos/pull/1667) | Adds a native DimOS embodiment layer for the RoboMaster TT / DJI Tello using its Wi-Fi UDP text SDK (commands on 8889, state on 8890, video on 11111). | +2542/-34 | 2026-03-25 | 2026-03-25 |
-| ❌ | jongmoon-konglabs | [#1368 fix(vision): correct LCM serialization for detection class_id and results_length](https://github.com/dimensionalOS/dimos/pull/1368) | Fixes two LCM serialization bugs: a type mismatch on `class_id` (int vs string) and an incorrect `results_length` field causing detection data corruption. | +138/-17 | 2026-02-25 | 2026-02-25 |
-| ❌ | kahzmic | [#1358 Feature: Fastlio working with Go2 navigation stack](https://github.com/dimensionalOS/dimos/pull/1358) | Integrates Mid-360 LiDAR into the Go2 navigation stack via the Fastlio native module, including a replay test case with Rerun visualization. | +883/-4 | 2026-02-24 | 2026-03-11 |
-| ❌ | kaiknower | [#1565 fix: default G1 camera to WebRTC with webcam fallback](https://github.com/dimensionalOS/dimos/pull/1565) | Makes the G1 primitive stack use the built-in WebRTC camera by default, keeping the previous local webcam path as a fallback. | +70/-17 | 2026-03-15 | 2026-03-15 |
-| ❌ | Kaweees | [#1434 Booster K1 integration](https://github.com/dimensionalOS/dimos/pull/1434) | Adds support for the Booster K1 robot with basic, spatial, and agentic blueprints. | +1494/-466 | 2026-03-06 | 2026-03-23 |
-| ❌ | Kaweees | [#1296 [DRAFT] Create Zenoh Transport Protocol](https://github.com/dimensionalOS/dimos/pull/1296) | Draft: implements a Zenoh transport layer as a high-performance pub/sub alternative. | +300/-2 | 2026-02-19 | 2026-02-19 |
-| ❌ | KrishnaH96 | [#1792 feature: add real-time Rerun URDF visualizer for robot arms](https://github.com/dimensionalOS/dimos/pull/1792) | Adds a real-time URDF robot arm visualizer integrated into Rerun, replacing the separate Drake Meshcat browser window. | +238/-0 | 2026-04-16 | 2026-04-16 |
-| ❌ | leshy | [#1390 Antim/sim integration merged](https://github.com/dimensionalOS/dimos/pull/1390) | Merges the Antim sim integration branch. | +4802/-4 | 2026-03-01 | 2026-05-03 |
-| ❌ | leshy | [#1787 Feat/integrate zenoh](https://github.com/dimensionalOS/dimos/pull/1787) | Integrates Zenoh transport into DimOS. | +1092/-11 | 2026-04-14 | 2026-04-14 |
-| ❌ | leshy | [#1598 feat(perception): add ORB-SLAM3 native module](https://github.com/dimensionalOS/dimos/pull/1598) | Adds an ORB-SLAM3 native module for monocular navigation experiments, with bindings moved to a separate repo due to GPL3 licensing. | +163/-5 | 2026-03-17 | 2026-03-26 |
-| ❌ | leshy | [#1653 [Vibed Experiment] feat: render TF tree as hierarchical Rerun entity paths](https://github.com/dimensionalOS/dimos/pull/1653) | Intercepts `TFMessage` in the Rerun bridge and renders transforms as hierarchical entity paths via DFS traversal of the accumulated TF tree. | +312/-32 | 2026-03-23 | 2026-03-23 |
-| ❌ | leshy | [#1622 [vibed experiment] Add Rust language interop example](https://github.com/dimensionalOS/dimos/pull/1622) | Adds a Rust example with a minimal pure-Rust LCM UDP multicast transport (~100 lines, no system LCM library), matching the existing C++/Lua/TypeScript examples. | +734/-0 | 2026-03-20 | 2026-03-20 |
-| ❌ | leshy | [#1597 initial depth anything module implementation](https://github.com/dimensionalOS/dimos/pull/1597) | Initial implementation of the Depth Anything monocular depth estimation module. | +283/-146 | 2026-03-17 | 2026-03-17 |
-| ❌ | leshy | [#1555 Revert "chore: add GitHub issue templates"](https://github.com/dimensionalOS/dimos/pull/1555) | Reverts #1517 (GitHub issue templates addition). | +0/-126 | 2026-03-14 | 2026-03-14 |
-| ❌ | LuigiVan01 | [#1902 feat: Visual servoing](https://github.com/dimensionalOS/dimos/pull/1902) | Adds visual servoing support for robot manipulation, including dynamic tracking modules. | +1078/-0 | 2026-04-22 | 2026-04-24 |
-| ✅ | mustafab0 | [#1897 Task: OpenArm Integration with DimOS](https://github.com/dimensionalOS/dimos/pull/1897) | Adds a from-scratch Damiao MIT-mode CAN driver and DimOS adapter for the OpenArm bimanual 7-DOF research arm, which ships no Python SDK. | +2552/-0 | 2026-04-22 | 2026-05-01 |
-| ❌ | mustafab0 | [#1357 Feature: go2 control coordinator TwistBase adapter](https://github.com/dimensionalOS/dimos/pull/1357) | Adds `UnitreeGo2Adapter` implementing `TwistBaseAdapter` so the Go2 can be driven through the `ControlCoordinator` via `cmd_vel`. | +661/-100 | 2026-02-24 | 2026-03-18 |
-| ❌ | mustafab0 | [#1410 Feature: G1 control coordinator adapter for mobile base cmd vel](https://github.com/dimensionalOS/dimos/pull/1410) | Adds two `TwistBaseAdapter` implementations for the Unitree G1, enabling unified velocity (Twist) control through the `ControlCoordinator` with DDS support. | +943/-5 | 2026-03-04 | 2026-03-04 |
-| ❌ | ouazmourad | [#1573 feat: MuJoCo drone simulation with city environment](https://github.com/dimensionalOS/dimos/pull/1573) | Adds a MuJoCo-based drone simulation with a city environment, a PD attitude `DroneController`, and a `SimulatedDroneConnection` module. | +1088/-1 | 2026-03-16 | 2026-03-16 |
-| ❌ | paul-nechifor | [#1735 feat(sim): dimsim as connection](https://github.com/dimensionalOS/dimos/pull/1735) | Wires DimSim up as a first-class connection module so it can be used in blueprints like hardware connections. | +1463/-65 | 2026-04-03 | 2026-05-02 |
-| ❌ | pmg5408 | [#1748 feat(control): RGB-only collision guardrail module at ~10 Hz](https://github.com/dimensionalOS/dimos/pull/1748) | Adds a reusable RGB-only collision guardrail that runs at ~10 Hz on the `cmd_vel` path, preventing behaviors like person-following from commanding motion into obstacles without depth sensing. | +2335/-0 | 2026-04-04 | 2026-04-08 |
-| ❌ | ruthwikdasyam | [#1788 Ruthwik/autoresearch](https://github.com/dimensionalOS/dimos/pull/1788) | Adds automated research capabilities to agents. | +2949/-53 | 2026-04-14 | 2026-04-15 |
-| ❌ | ruthwikdasyam | [#1412 feat(mcp): add OpenClaw MCP bridge plugin](https://github.com/dimensionalOS/dimos/pull/1412) | Adds an OpenClaw plugin at `dimos/web/plugin_openclaw/` that bridges DimOS MCP tools into OpenClaw, with a setup README. | +7177/-23 | 2026-03-04 | 2026-03-06 |
-| ❌ | salmanmkc | [#1567 Upgrade GitHub Actions to latest versions](https://github.com/dimensionalOS/dimos/pull/1567) | Bumps all GitHub Actions to their latest versions for bug fixes and security patches. | +17/-15 | 2026-03-15 | 2026-03-15 |
-| ❌ | salmanmkc | [#1566 Upgrade GitHub Actions for Node 24 compatibility](https://github.com/dimensionalOS/dimos/pull/1566) | Upgrades GitHub Actions to versions supporting Node 24 ahead of Node 20's April 2026 EOL. | +9/-9 | 2026-03-15 | 2026-03-15 |
-| ❌ | skorinko | [#1881 [codex] Reconstruct rerun TF trees in the bridge](https://github.com/dimensionalOS/dimos/pull/1881) | Teaches `MultiTBuffer` to publish transform updates and makes `RerunBridgeModule` reconstruct hierarchical TF frame chains logged at correct Rerun entity paths. | +270/-1 | 2026-04-18 | 2026-04-18 |
-| ❌ | snktshrma | [#1576 feat: Ardupilot support for Gazebo drone simulation](https://github.com/dimensionalOS/dimos/pull/1576) | Adds Gazebo + ArduPilot SITL integration with RTP video stream, MAVLink position targeting, and basic/spatial/agentic blueprints. | +853/-222 | 2026-03-16 | 2026-03-26 |
-| ❌ | spomichter | [#1688 fix(tests): macOS timestamp alignment flaky test](https://github.com/dimensionalOS/dimos/pull/1688) | Fixes a flaky `test_timestamp_alignment` on macOS CI caused by timing sensitivity in backpressure frame-drop logic. | +4/-3 | 2026-03-26 | 2026-03-26 |
-| ❌ | spomichter | [#1402 docs: compact system requirements into table](https://github.com/dimensionalOS/dimos/pull/1402) | Replaces the verbose System Requirements section in README with a compact table, moving details to `docs/`. | +67/-23 | 2026-03-03 | 2026-03-03 |
-| ❌ | spomichter | [#1288 feat: AGIbot nav test blueprint using ROSNav bridge](https://github.com/dimensionalOS/dimos/pull/1288) | Adds an AGIbot navigation test blueprint composing ROSNav with explicit ROS/default transport assignments. | +65/-0 | 2026-02-18 | 2026-02-18 |
-| ❌ | SUMMERxYANG | [#1533 fix(test): resolve thread leak failures in CI](https://github.com/dimensionalOS/dimos/pull/1533) | Fixes flaky `test_process_crash_triggers_stop` CI failures caused by `run_forever`/`_lcm_loop`/`_watch_process` threads not closing fast enough after a simulated crash. | +13/-3 | 2026-03-12 | 2026-03-23 |
-| ❌ | tomaioo | [#1777 Security: MCP server defaults to public network binding](https://github.com/dimensionalOS/dimos/pull/1777) | High-severity fix: changes the MCP server default binding from public network to localhost in `global_config.py`. | +1/-1 | 2026-04-11 | 2026-04-11 |
-| ❌ | Viswa4599 | [#1387 Add Antim Labs sim integration module (dimsim)](https://github.com/dimensionalOS/dimos/pull/1387) | Adds a native DimSim bridge (`NativeModule`) and nav blueprint for browser-based 3D simulation with LCM transport. | +3416/-1837 | 2026-03-01 | 2026-03-01 |
-| ❌ | zhangyinxina-ui | [#1945 test: add fast unit tests for LFS pointer detection](https://github.com/dimensionalOS/dimos/pull/1945) | Adds five fast pytest cases for `_is_lfs_pointer_file` covering valid LFS headers, oversized files, plain text, missing paths, and invalid UTF-8; no network or `git lfs pull` required. | +665/-0 | 2026-04-30 | 2026-04-30 |
-| ❌ | zhangyinxina-ui | [#1928 Add claude GitHub actions](https://github.com/dimensionalOS/dimos/pull/1928) | Adds Claude-powered GitHub Actions automation. | +502/-0 | 2026-04-28 | 2026-04-28 |
+<div align="center">The Agentive Operating System for Physical Space</div>
+
+<div align="center"><a href="https://discord.gg/dimos">https://discord.gg/dimos</a></div>
+
+# Release v0.0.12: memory2 streaming engine, async modules, OpenArm + G1 low-level, MuJoCo manipulation, slimmer install
+
+## TL;DR
+
+memory2 lands as a typed streaming observation engine. Modules can now be `async def`. Three new robots: OpenArm bimanual, G1 whole-body low-level, Go2 over Unitree SDK2. Manipulation now runs in MuJoCo. The base install drops several hundred MB: perception, sim, and whisper are now opt-in extras.
+
+## Highlights
+
+99 commits, 11 contributors, 972 files changed.
+
+## ⚠️ Breaking Changes
+
+Most breakers are import / config renames. The install shrinkage requires opting into extras you used to get for free.
+
+- Perception (and torch, bitsandbytes) removed from base install — `pip install 'dimos[perception]'` to opt in. ([#1888](https://github.com/dimensionalOS/dimos/pull/1888))
+- Sim removed from base install (~550 MB) — `pip install 'dimos[sim]'`. ([#1878](https://github.com/dimensionalOS/dimos/pull/1878))
+- `faster-whisper` is the default STT — `pip install 'dimos[whisper]'` for full Whisper. ([#1877](https://github.com/dimensionalOS/dimos/pull/1877))
+- `Blueprint.build` removed — use `ModuleCoordinator.build(blueprint)` and import from `dimos.core.coordination`. ([#1744](https://github.com/dimensionalOS/dimos/pull/1744))
+- Module `Config` must be a `pydantic.BaseModel`; module `__init__` signature standardized. ([#1510](https://github.com/dimensionalOS/dimos/pull/1510))
+- `__init__.py` re-exports removed — import directly from defining modules. ([#1545](https://github.com/dimensionalOS/dimos/pull/1545))
+- Blueprint aliases removed — use `MyModule.blueprint()` instead of `my_module()`. ([#1606](https://github.com/dimensionalOS/dimos/pull/1606))
+- Old `Agent` class removed — use the `*-agentic-mcp` blueprints / MCP server. ([#1657](https://github.com/dimensionalOS/dimos/pull/1657))
+- Teleop blueprints regrouped under `teleop_*`; `VisualizingTeleopModule` removed. ([#1602](https://github.com/dimensionalOS/dimos/pull/1602))
+- Manipulation: joint names use `/` (`arm/joint1`); `WorldStateMonitor` → `RobotStateMonitor`; `_hardware.py` removed in favor of `RobotConfig`. ([#1728](https://github.com/dimensionalOS/dimos/pull/1728), [#1725](https://github.com/dimensionalOS/dimos/pull/1725))
+- `use_mesh_obstacles` default flipped to `False`; `ObjectDB` no longer matches by name. ([#1656](https://github.com/dimensionalOS/dimos/pull/1656))
+
+## 🚀 Upgrade
+
+```bash
+pip install -U 'dimos[perception,sim,whisper]'
+```
+
+Drop extras you don't use.
+
+## ✨ New Features
+
+### memory2
+
+Typed streaming observation engine. memory2 replaces per-blueprint perception buffers with first-class streams that record, query, and visualize together.
+
+- Stream/Observation primitives, SQLite + R*Tree + vec0 backends, codecs, live channels. ([#1536](https://github.com/dimensionalOS/dimos/pull/1536)) by [@leshy](https://github.com/leshy)
+- Recorder/Query modules, semantic search, 3D detection projections, ~10× smaller replay files. ([#1769](https://github.com/dimensionalOS/dimos/pull/1769)) by [@leshy](https://github.com/leshy)
+- StreamModules + Go2 auto-recorder + visualization scaffolding. ([#1682](https://github.com/dimensionalOS/dimos/pull/1682), [#1925](https://github.com/dimensionalOS/dimos/pull/1925), [#1637](https://github.com/dimensionalOS/dimos/pull/1637)) by [@leshy](https://github.com/leshy)
+
+### Async modules & agent API
+
+Modules can now be `async def`. New surface area for scripting and tool-calling agents.
+
+- Async modules: `async def` handlers/RPCs, `@arpc`, `self.spawn`, latest-only dispatch. ([#1920](https://github.com/dimensionalOS/dimos/pull/1920)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- Porcelain Python API: `connect()` to script against a running DimOS. ([#1779](https://github.com/dimensionalOS/dimos/pull/1779)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- `app.peek_stream(name, timeout)` for one-shot stream samples. ([#1909](https://github.com/dimensionalOS/dimos/pull/1909)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- MCP tool streams: tools push progress back to agents during a single tool call. ([#1713](https://github.com/dimensionalOS/dimos/pull/1713)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- Modules can be restarted at runtime; multiple blueprints can start after startup. ([#1755](https://github.com/dimensionalOS/dimos/pull/1755), [#1744](https://github.com/dimensionalOS/dimos/pull/1744)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- New patrolling module + `unitree-go2-security` agentic patrol blueprint; patrol rewritten as an async module. ([#1488](https://github.com/dimensionalOS/dimos/pull/1488), [#1619](https://github.com/dimensionalOS/dimos/pull/1619), [#1939](https://github.com/dimensionalOS/dimos/pull/1939)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- Blueprint config via CLI `-o key=value`, `__` env vars, and `--config=foo.json`; `--help` lists options. ([#1543](https://github.com/dimensionalOS/dimos/pull/1543)) by [@Dreamsorcerer](https://github.com/Dreamsorcerer)
+
+### Robot support
+
+- OpenArm bimanual: from-scratch CAN driver, adapter, blueprints, mock + real planner. ([#1897](https://github.com/dimensionalOS/dimos/pull/1897)) by [@mustafab0](https://github.com/mustafab0)
+- G1 humanoid: 500 Hz whole-body low-level coordinator + `unitree-g1-coordinator` blueprint. ([#1954](https://github.com/dimensionalOS/dimos/pull/1954)) by [@mustafab0](https://github.com/mustafab0)
+- Go2 over Unitree SDK2 (`dimos[unitree-dds]`) with Nix-based cyclonedds setup. ([#1885](https://github.com/dimensionalOS/dimos/pull/1885)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Go2 rage mode (~2.5 m/s) over WebRTC + dedicated keyboard-teleop blueprint. ([#1903](https://github.com/dimensionalOS/dimos/pull/1903)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Go2 WebRTC TwistAdapter integrated with ControlCoordinator. ([#1362](https://github.com/dimensionalOS/dimos/pull/1362)) by [@mustafab0](https://github.com/mustafab0)
+- New Hong Kong office Go2 replay datasets. ([#1991](https://github.com/dimensionalOS/dimos/pull/1991)) by [@leshy](https://github.com/leshy)
+
+### Manipulation in MuJoCo
+
+Any manipulation blueprint can now run in sim with `--simulation`.
+
+```bash
+dimos run xarm6-mujoco --simulation
+```
+
+- Manipulation in MuJoCo: `--simulation` spins up a sim arm. ([#1639](https://github.com/dimensionalOS/dimos/pull/1639)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Quest teleop in MuJoCo for xArm6 + Piper, with eye-in-hand sim cameras. ([#1958](https://github.com/dimensionalOS/dimos/pull/1958)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Sim assets for xArm6 and Piper + `MujocoCamera` (drop-in RealSense replacement in sim). ([#1642](https://github.com/dimensionalOS/dimos/pull/1642), [#1694](https://github.com/dimensionalOS/dimos/pull/1694)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Unified `RobotConfig`: parse joints/DOF/limits from URDF/MJCF instead of hand-wiring. ([#1699](https://github.com/dimensionalOS/dimos/pull/1699)) by [@mustafab0](https://github.com/mustafab0)
+- Drake loader supports MJCF; configured home pose + EE orientation honored when planning. ([#1722](https://github.com/dimensionalOS/dimos/pull/1722)) by [@mustafab0](https://github.com/mustafab0)
+- Manipulation demo: `look`/`drop_on` skills, distance-adaptive grasps, structured agent prompt. ([#1656](https://github.com/dimensionalOS/dimos/pull/1656)) by [@mustafab0](https://github.com/mustafab0)
+- Control blueprints split into a package; hardcoded IPs replaced with env vars (`XARM7_IP`, …). ([#1601](https://github.com/dimensionalOS/dimos/pull/1601)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Unity simulator as a DimOS module (`dimos run unity-sim`); auto-downloads on Linux x86. ([#1539](https://github.com/dimensionalOS/dimos/pull/1539)) by [@jeff-hykin](https://github.com/jeff-hykin)
+
+### Core & visualizer
+
+- Rust native modules: write performance-critical modules in Rust (LCM transport, `NativeModule` API). ([#1794](https://github.com/dimensionalOS/dimos/pull/1794)) by [@aclauer](https://github.com/aclauer)
+- Watchdog kills all DimOS child processes (and grandchildren) when the parent exits. ([#1886](https://github.com/dimensionalOS/dimos/pull/1886)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- DockerModules restored: parallel deploy, image pull, build args, rebuild on Dockerfile change. ([#1431](https://github.com/dimensionalOS/dimos/pull/1431)) by [@jeff-hykin](https://github.com/jeff-hykin)
+- Voxel maps render as Rerun Points3D spheres (~10× faster at high point counts). ([#1793](https://github.com/dimensionalOS/dimos/pull/1793)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Rerun pipeline latency: PointCloud2 ~350 ms → ~5 ms; costmap ~40 ms → ~5 ms. ([#1747](https://github.com/dimensionalOS/dimos/pull/1747)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Blueprint module dependency graph auto-rendered as a Graph tab in Rerun. ([#1705](https://github.com/dimensionalOS/dimos/pull/1705)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Viewer remote `--connect` works again — clicks/teleop flow over websockets. ([#1784](https://github.com/dimensionalOS/dimos/pull/1784)) by [@jeff-hykin](https://github.com/jeff-hykin)
+- `dtop` shows native child-process CPU; adds `--log` and `dtop-plot`. ([#1880](https://github.com/dimensionalOS/dimos/pull/1880)) by [@aclauer](https://github.com/aclauer)
+
+## 🐛 Bug Fixes
+
+- macOS UDP receive buffer probed up to 32 MiB. ([#1789](https://github.com/dimensionalOS/dimos/pull/1789)) by [@Dreamsorcerer](https://github.com/Dreamsorcerer)
+- `--disable` works again; module-by-name lookup fixed. ([#1707](https://github.com/dimensionalOS/dimos/pull/1707), [#1689](https://github.com/dimensionalOS/dimos/pull/1689)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- `CameraModule.stop()` reachable via RPC; doc imports use canonical paths. ([#1773](https://github.com/dimensionalOS/dimos/pull/1773)) by [@jeff-hykin](https://github.com/jeff-hykin)
+- Python 3.10 compat (`typing_extensions.Self`); skip `pyrealsense2` on macOS; fix `nix develop` LCM build on macOS. ([#1621](https://github.com/dimensionalOS/dimos/pull/1621), [#1556](https://github.com/dimensionalOS/dimos/pull/1556), [#1610](https://github.com/dimensionalOS/dimos/pull/1610)) by [@jeff-hykin](https://github.com/jeff-hykin)
+- Rerun grid raised above the costmap; viewer bumped to 0.30.0a6. ([#1714](https://github.com/dimensionalOS/dimos/pull/1714), [#1690](https://github.com/dimensionalOS/dimos/pull/1690), [#1785](https://github.com/dimensionalOS/dimos/pull/1785)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+
+## ⚡ Performance
+
+- `dimos --help` ~5 s → ~2 s by trimming heavy imports and deferring `o3dpickle`. ([#1571](https://github.com/dimensionalOS/dimos/pull/1571), [#1721](https://github.com/dimensionalOS/dimos/pull/1721)) by [@jeff-hykin](https://github.com/jeff-hykin), [@Dreamsorcerer](https://github.com/Dreamsorcerer)
+
+## 🔒 Security
+
+- MCP/Foxglove/GStreamer bind to localhost by default; set `MCP_HOST=0.0.0.0` to expose. ([#1698](https://github.com/dimensionalOS/dimos/pull/1698)) by [@vrinek](https://github.com/vrinek)
+- Update vulnerable dependencies flagged by Dependabot. ([#1989](https://github.com/dimensionalOS/dimos/pull/1989)) by [@paul-nechifor](https://github.com/paul-nechifor)
+
+## 👥 New Contributors
+
+- [@aclauer](https://github.com/aclauer) made their first contribution in [#1794](https://github.com/dimensionalOS/dimos/pull/1794)
+- [@vrinek](https://github.com/vrinek) made their first contribution in [#1698](https://github.com/dimensionalOS/dimos/pull/1698)
+
+**Full Changelog**: https://github.com/dimensionalOS/dimos/compare/v0.0.11...v0.0.12
