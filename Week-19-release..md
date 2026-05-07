@@ -116,7 +116,7 @@ dimos run xarm6-mujoco --simulation
 
 ## 👥 New Contributors
 
-- [@aclauer](https://github.com/aclauer) made their first contribution in [#1794](https://github.com/dimensionalOS/dimos/pull/1794)
-- [@vrinek](https://github.com/vrinek) made their first contribution in [#1698](https://github.com/dimensionalOS/dimos/pull/1698)
+- [@aclauer](https://github.com/aclauer) made his first contribution in [#1794](https://github.com/dimensionalOS/dimos/pull/1794)
+- [@vrinek](https://github.com/vrinek) made his first contribution in [#1698](https://github.com/dimensionalOS/dimos/pull/1698)
 
 **Full Changelog**: https://github.com/dimensionalOS/dimos/compare/v0.0.11...v0.0.12
