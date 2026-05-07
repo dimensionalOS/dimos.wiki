@@ -25,7 +25,7 @@ Most breakers are import / config renames. The install shrinkage requires opting
 - Module `Config` must be a `pydantic.BaseModel`; module `__init__` signature standardized. ([#1510](https://github.com/dimensionalOS/dimos/pull/1510))
 - `__init__.py` re-exports removed — import directly from defining modules. ([#1545](https://github.com/dimensionalOS/dimos/pull/1545))
 - Blueprint aliases removed — use `MyModule.blueprint()` instead of `my_module()`. ([#1606](https://github.com/dimensionalOS/dimos/pull/1606))
-- Old `Agent` class removed — use the `*-agentic-mcp` blueprints / MCP server. ([#1657](https://github.com/dimensionalOS/dimos/pull/1657))
+- Old `Agent` class removed — now agent communication is just through MCP. ([#1657](https://github.com/dimensionalOS/dimos/pull/1657))
 - Teleop blueprints regrouped under `teleop_*`; `VisualizingTeleopModule` removed. ([#1602](https://github.com/dimensionalOS/dimos/pull/1602))
 - Manipulation: joint names use `/` (`arm/joint1`); `WorldStateMonitor` → `RobotStateMonitor`; `_hardware.py` removed in favor of `RobotConfig`. ([#1728](https://github.com/dimensionalOS/dimos/pull/1728), [#1725](https://github.com/dimensionalOS/dimos/pull/1725))
 - `use_mesh_obstacles` default flipped to `False`; `ObjectDB` no longer matches by name. ([#1656](https://github.com/dimensionalOS/dimos/pull/1656))
