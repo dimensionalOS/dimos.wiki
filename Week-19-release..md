@@ -52,7 +52,7 @@ Typed streaming observation engine. memory2 replaces per-blueprint perception bu
 
 Modules can now be `async def`. New surface area for scripting and tool-calling agents.
 
-- Async modules: `async def` handlers/RPCs, `@arpc`, `self.spawn`, latest-only dispatch. ([#1920](https://github.com/dimensionalOS/dimos/pull/1920)) by [@paul-nechifor](https://github.com/paul-nechifor)
+- Async modules: `async def` handlers/RPCs, async `@rpc`, `self.spawn`, latest-only dispatch. ([#1920](https://github.com/dimensionalOS/dimos/pull/1920)) by [@paul-nechifor](https://github.com/paul-nechifor)
 - Porcelain Python API: `connect()` to script against a running DimOS. ([#1779](https://github.com/dimensionalOS/dimos/pull/1779)) by [@paul-nechifor](https://github.com/paul-nechifor)
 - `app.peek_stream(name, timeout)` for one-shot stream samples. ([#1909](https://github.com/dimensionalOS/dimos/pull/1909)) by [@paul-nechifor](https://github.com/paul-nechifor)
 - MCP tool streams: tools push progress back to agents during a single tool call. ([#1713](https://github.com/dimensionalOS/dimos/pull/1713)) by [@paul-nechifor](https://github.com/paul-nechifor)
