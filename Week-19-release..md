@@ -12,7 +12,7 @@ memory2 lands as a typed streaming observation engine. Modules can now be `async
 
 ## Highlights
 
-99 commits, 11 contributors, 972 files changed.
+108 commits, 11 contributors, 972 files changed.
 
 ## ⚠️ Breaking Changes
 
@@ -67,6 +67,7 @@ Modules can now be `async def`. New surface area for scripting and tool-calling 
 - Go2 over Unitree SDK2 (`dimos[unitree-dds]`) with Nix-based cyclonedds setup. ([#1885](https://github.com/dimensionalOS/dimos/pull/1885)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Go2 rage mode (~2.5 m/s) over WebRTC + dedicated keyboard-teleop blueprint. ([#1903](https://github.com/dimensionalOS/dimos/pull/1903)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Go2 WebRTC TwistAdapter integrated with ControlCoordinator. ([#1362](https://github.com/dimensionalOS/dimos/pull/1362)) by [@mustafab0](https://github.com/mustafab0)
+- `dimos go2tool discover` / `connect-wifi`: find Go2s on LAN or over Bluetooth and configure Wi-Fi without the vendor app. ([#1990](https://github.com/dimensionalOS/dimos/pull/1990)) by [@leshy](https://github.com/leshy)
 - New Hong Kong office Go2 replay datasets. ([#1991](https://github.com/dimensionalOS/dimos/pull/1991)) by [@leshy](https://github.com/leshy)
 
 ### Manipulation in MuJoCo
@@ -77,7 +78,7 @@ Any manipulation blueprint can now run in sim with `--simulation`.
 dimos --simulation run coordinator-xarm7
 ```
 
-- Manipulation in MuJoCo: `--simulation` spins up a sim arm. ([#1639](https://github.com/dimensionalOS/dimos/pull/1639)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Manipulation in MuJoCo: `--simulation` spins up a sim arm; coordinator and teleop blueprints (xArm6/xArm7/Piper) honor the flag, replacing per-arm sim blueprints. ([#1639](https://github.com/dimensionalOS/dimos/pull/1639), [#2027](https://github.com/dimensionalOS/dimos/pull/2027)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Quest teleop in MuJoCo for xArm6 + Piper, with eye-in-hand sim cameras. ([#1958](https://github.com/dimensionalOS/dimos/pull/1958)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Sim assets for xArm6 and Piper + `MujocoCamera` (drop-in RealSense replacement in sim). ([#1642](https://github.com/dimensionalOS/dimos/pull/1642), [#1694](https://github.com/dimensionalOS/dimos/pull/1694)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Unified `RobotConfig`: parse joints/DOF/limits from URDF/MJCF instead of hand-wiring. ([#1699](https://github.com/dimensionalOS/dimos/pull/1699)) by [@mustafab0](https://github.com/mustafab0)
@@ -95,7 +96,7 @@ dimos --simulation run coordinator-xarm7
 - Rerun pipeline latency: PointCloud2 ~350 ms → ~5 ms; costmap ~40 ms → ~5 ms. ([#1747](https://github.com/dimensionalOS/dimos/pull/1747)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Blueprint module dependency graph auto-rendered as a Graph tab in Rerun. ([#1705](https://github.com/dimensionalOS/dimos/pull/1705)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
 - Viewer remote `--connect` works again — clicks/teleop flow over websockets. ([#1784](https://github.com/dimensionalOS/dimos/pull/1784)) by [@jeff-hykin](https://github.com/jeff-hykin)
-- `dtop` shows native child-process CPU; adds `--log` and `dtop-plot`. ([#1880](https://github.com/dimensionalOS/dimos/pull/1880)) by [@aclauer](https://github.com/aclauer)
+- `dtop` shows native child-process CPU; `dtop --log` records metrics to a memory2 SQLite store for offline plotting. ([#1880](https://github.com/dimensionalOS/dimos/pull/1880), [#2004](https://github.com/dimensionalOS/dimos/pull/2004)) by [@aclauer](https://github.com/aclauer)
 
 ## 🐛 Bug Fixes
 
@@ -104,6 +105,8 @@ dimos --simulation run coordinator-xarm7
 - `CameraModule.stop()` reachable via RPC; doc imports use canonical paths. ([#1773](https://github.com/dimensionalOS/dimos/pull/1773)) by [@jeff-hykin](https://github.com/jeff-hykin)
 - Python 3.10 compat (`typing_extensions.Self`); skip `pyrealsense2` on macOS; fix `nix develop` LCM build on macOS. ([#1621](https://github.com/dimensionalOS/dimos/pull/1621), [#1556](https://github.com/dimensionalOS/dimos/pull/1556), [#1610](https://github.com/dimensionalOS/dimos/pull/1610)) by [@jeff-hykin](https://github.com/jeff-hykin)
 - Rerun grid raised above the costmap; viewer bumped to 0.30.0a6. ([#1714](https://github.com/dimensionalOS/dimos/pull/1714), [#1690](https://github.com/dimensionalOS/dimos/pull/1690), [#1785](https://github.com/dimensionalOS/dimos/pull/1785)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
+- Go2 lidar timestamps repaired: non-monotonic frames clamped to the expected period; older firmware that never updates timestamps falls back to system time after a calibration window. ([#1992](https://github.com/dimensionalOS/dimos/pull/1992), [#2021](https://github.com/dimensionalOS/dimos/pull/2021)) by [@leshy](https://github.com/leshy), [@aclauer](https://github.com/aclauer)
+- Replay memory leak fixed. ([#2025](https://github.com/dimensionalOS/dimos/pull/2025)) by [@leshy](https://github.com/leshy)
 
 ## ⚡ Performance
 
