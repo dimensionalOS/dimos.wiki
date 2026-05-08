@@ -153,3 +153,75 @@ sleep 10; uv run dimos agent-send "follow the person wearing ..."
 uv run dimos run unitree-go2-agentic
 uv run dimos agent-send "show the heart symbol"
 ```
+
+## CLI sanity
+
+```bash
+uv run dimos list
+uv run dimos show-config
+uv run dimos run unitree-go2 --help
+```
+
+* Each prints sensible output, no tracebacks.
+
+## Replay mode (no hardware)
+
+```bash
+uv run dimos --replay run unitree-go2
+uv run dimos --replay --replay-db go2_bigoffice run unitree-go2-memory
+```
+
+## MuJoCo simulation
+
+```bash
+uv run dimos --simulation run unitree-go2
+uv run dimos --simulation run unitree-go2-agentic
+uv run dimos --simulation run unitree-g1-sim
+```
+
+## demo-camera
+
+```bash
+uv run dimos run demo-camera
+```
+
+* Webcam feed appears in rerun.
+
+## Daemon lifecycle
+
+```bash
+uv run dimos run unitree-go2-agentic --daemon
+uv run dimos status
+uv run dimos log -n 50
+uv run dimos log -f   # Ctrl+C
+uv run dimos agent-send "say hello"
+uv run dimos restart
+uv run dimos stop
+```
+
+## MCP CLI
+
+```bash
+uv run dimos run unitree-go2-agentic --daemon
+uv run dimos mcp list-tools
+uv run dimos mcp call relative_move --arg forward=0.3
+uv run dimos mcp call observe
+uv run dimos mcp status
+uv run dimos mcp modules
+uv run dimos stop
+```
+
+## lcmspy
+
+Run any blueprint, then in another terminal:
+
+```bash
+uv run lcmspy
+```
+
+## dtop
+
+```bash
+uv run dimos --dtop run unitree-go2
+uv run dtop
+```
