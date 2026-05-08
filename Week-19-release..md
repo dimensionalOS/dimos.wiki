@@ -74,7 +74,7 @@ Modules can now be `async def`. New surface area for scripting and tool-calling 
 Any manipulation blueprint can now run in sim with `--simulation`.
 
 ```bash
-dimos run xarm6-mujoco --simulation
+dimos --simulation run coordinator-xarm7
 ```
 
 - Manipulation in MuJoCo: `--simulation` spins up a sim arm. ([#1639](https://github.com/dimensionalOS/dimos/pull/1639)) by [@ruthwikdasyam](https://github.com/ruthwikdasyam)
