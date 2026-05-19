@@ -6,12 +6,20 @@ vla/manip
 stereo nav/mono nav
 
 **all** wednesday
-- TODO release dev -> main/master
+- DONE release dev -> main/master
 
+**FDE**
+- meet in the morning, review FDE tagged issues, make sure those are delegated
+  https://github.com/dimensionalOS/dimos/issues?q=is%3Aissue%20state%3Aopen%20label%3AFDE
+
+  
 **Pim** ACT end of May grabbing boxes off tables
-- TODO PR Groot policy (ready, sorting comments)
+- TODO PR Teleop G1
 - TODO PR Pointing (getting ready?)
-- TODO PR Sim (maybe talk? idk)
+
+- DEFER PR Groot policy (ready, sorting comments)
+
+- MEET Sim (next week)
 
 ```python
 g1.point_to(PoseStamped)
@@ -19,19 +27,21 @@ g1.point_to(PoseStamped)
 - ... sim work (we want to load textured meshes) 
 
 **Kratos**
-review of nav stack
-- TODO fix drunk G1
-- TODO wheel platform jeff's certified nav (working title)
+- MEET ivan 1 on 1
+- TODO jeff nav help
 
 **Sam**
-- TODO 90% of tests running in GH runner. External PRs can run against these and parellise.
-- TODO Linter also running on GH runner.
-- TODO Self hosted runner only runs remaining (currently 140) tests which need ROS, LFS or something similar. Only runs on internal PRs.
+- DONE 90% of tests running in GH runner. External PRs can run against these and parellise.
+- DONE Linter also running on GH runner.
+- DONE Self hosted runner only runs remaining (currently 140) tests which need ROS, LFS or something similar. Only runs on internal PRs.
+- DONE deps split (base very light, no torch dep)
+
 - TODO Tightening up security of the workflows.
-- TODO deps split (base very light, no torch dep)
-
-- TODO - antim labs CI
-
+- TODO CI cleanup (flakey tests)
+- TODO @stash give AWS access to runners
+- TODO auto deployments on github tags
+- TODO github auto tests for external contributors?
+  
 **Ivan**
 - DONE release notes for stash
 - DONE agents review - mem2 integration, module writing?
@@ -40,61 +50,74 @@ review of nav stack
 - DONE MEET on precision vs speed control spec (multi body)
 - DONE review antim labs simulation
 - DONE figure out nav project + bona, make a roadmap 6 weeks to POC
-- TODO multi embodiment deployment
-- TODO password management system review
-- TODO aws service infra?
+- DONE april tags
 - TODO mid360 dimos nav (loop closure working, april tag )
-
+- TODO nav
+  
 **Dan**
-- TODO april tag localizer
-
+- DONE april tag localizer
+  
 **Jeff**
 - DONE merge, nav hoping by end of Tue
-- MEET nav
 - TODO testing & issue fixes
 - TODO move out of fastlio plz
+- MEET nav
   
 **Mustafa**
-- DONE - benchmarks - share with Ivan
-- DONE - galaxia integration work - visiting them again
-- DONE - MEET on precision vs speed control
+Do not iterate on controllers, we are designing architecture, not tuning controllers
 
-- TODO - SPEED STUFF
-- TO MERGE - some teleop, manip
-- TODO - setup jetson go2
-- TODO - merge robot modeling/benchmark module
-- TODO - Ivan can test trajectory control on his go2, not integrated as a module, but separate scripts 
+- TODO SPEED STUFF
+  Module that takes path, and live tunable precision,
+  follows path at max speed for requested precision
+  (given the controller used)
 
-.. backpack, charging
+- MEET Ivan
 
-**Paul**
-- TODO Extracting connections to separate modules (testing PR)
-  
-- TODO compose feedback for antim labs with Ivan
-  
-- TODO Remove rpyc
-- TODO Agents review - mem2 integration, module writing?
-  https://github.com/dimensionalOS/dimos/issues/1970
-  
+
+**Someone**
+- TODO Parallel/Sequential  
   for trial issue?
   @rpc(thread="body")
   @rpc(thread="body")
   @rpc(thread="sound")
 
-- MEET blueprint multibody
+**Mario**
+- finetuning local models
+- TODO MEET on this
+  
+**Paul**
+- REVIEW Extracting connections to separate modules (testing PR)
+
+- REVIEW Remove rpyc
+  
+- DONE compose feedback for antim labs with Ivan
+
+- TODO Navigate through unknown areas.
+
+- TODO Agents review - mem2 integration, module writing?
+  https://github.com/dimensionalOS/dimos/issues/1970
+  
+  Probably connection.py needs to reetry connection as it's flakey
+
+- DEFER blueprint multibody
   
 **Ruthwik**
 - TODO teleop with Stash
-- MEET on teleop 
 
 **Andrew**
 - DONE dtop multiprocess
-- TODO o3d on jetson!
-- TODO rust module stuff
+- DEFER o3d on jetson
+- DONE rust module stuff
+- DONE voxel raytracing
+- TODO voxel raytracing tune
+- TODO 3D path planning
 
 **Ezen**
-- DONE MEET on drones, blueprint
-..multibody work on our end
+- TODO done guys are vibing demos
+- TODO holybro setup
+- TODO what's up with comms?
+
+Good for us to have multi body support but idk when (month?)
 
 ---
 
