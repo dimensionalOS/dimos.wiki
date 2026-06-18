@@ -4,42 +4,38 @@ NAV, TELEOP, PHYSICAL CI
 **FDE**
 - MEET meet in the morning, review FDE tagged issues, make sure those are delegated
   https://github.com/dimensionalOS/dimos/issues?q=is%3Aissue%20state%3Aopen%20label%3AFDE
+  let's quickly meet and review this
 
- let's quickly meet and review this
+- REVIEW go2 stuff
 
+**Krishna**
+- FDE label stuff
+- TODO Hip issue with G1
+- REVIEW Readme task (G1 what's alpha/experimental make it clear in the readme)
+- TODO self charging - figure out go2 nipples <3
+  
 **Pim** (manip humanoid)
 ACT end of May grabbing boxes off tables
-- REVIEW PR Groot policy (ready, sorting comments)
+- MERGE PR Groot policy (ready, sorting comments)
 - TODO PR Reachability
 
 ```python
 g1.point_to(PoseStamped)
 ```
-- ... sim work (we want to load textured meshes)
-
-**Krishna**
-- Lerobot leader arms
-- DONE X2 recordings
-- DONE FDE GO2 Firmware task!
-- REVIEW Readme task (G1 what's alpha/experimental make it clear in the readme)
-- DONE data recording support
-- DONE remove docker, manip stuff
-- Mustafa tuning of wheel base
-- TODO FDE label
-- TODO Hip issue with G1
-
-**Tom/CC** (manip general)
-- TODO bimanual teleop stuff, more next week
-  related to teleop, act
+- Sim work (we want to load textured meshes)
+- Mustafa & Ivan meet and agree on goals for the meeting & sync with Pim
   
-  multi blueprints .. (Ivan & Paul)
-
 **Sam**
+
+Ivan promises to sync with Sam today
+
+- Cachex nix build service
 
 - For Ivan make sure his issues are written & he's working on it
 
+- TODO config requirements for teleop guys
+
 - TODO CI cleanup (flakey tests)
-- TODO for ivan - reduce hours to 20h a week
 
 - TODO ARM CI
   
@@ -50,98 +46,77 @@ g1.point_to(PoseStamped)
   Paul give sample to Sam, mujoco and dimsim
   Run nightly or Main merge?
 
-**Eric & Ivan**
-- TODO dds connection module for go2?
-- DONE wifi setup oh my god
-- FPS Mode
-- hacked go2, pulled out all original policies
-- full isaacsim training environment
-- training env work
-- distilled go2 models into Dimensional model
-- DONE prod roomba
-- TODO dimensional go2 training env
-- TODO let's see how we pub this?
+**Eric**
+- TODO lidar input obstacle avoidance (goal is stairs)
+- TODO (if time) parkour stuff
+- TODO (if time/feel like it) front arm manip control
+- TODO (to wrap up) LCM connection for RL stuff to dimos?
+  
+**Ivan**
 
+- TODO bring a lidar from China for Paul
+  can have tom order hardware for paul directly
 
-**Dan**
-- DONE April tag moving to detection stack (detection3d msgs), april detectors as mem2 transforms
-- DONE Stream temporal alignment
-- REVIEW Perception/detection rewrite
-- TODO Come to China!!!
-
-**Jeff**
-
-RUSTLIO?! 
-
-- TODO Recording
-- TODO g1 simple go2 like nav
-
-```python
-self.tf.publish(Transform(...))
-```
-- MEET static transforms (REVIEW IVAN PLZ)
+- TODO Pure modules (transforms)
+- TODO Multi blueprint thing
+- figure out order of galaxia R1 pro, china team integrates rust connection
+- REVIEW merge webrtc transport stuff
 
 **Mustafa**
-- TODO "galaxia stuff"
-- TODO go2 mid360 package
-- TODO trajectory control
-- TODO obstacle avoidance body aware?
-- MEET on controllers & obstacles with Ivan
+- ONGOING "galaxia stuff"
+- ONGOING trajectory control
 - TODO manip bimanual, VLA stuff
+- MEET nav/trajectory
+
+**Dan**
+- MERGE experimental go2 controller
+- TODO Last mile / april tag / charging
+- TODO trajectory, building a labyrinth
+- CANCEL Stream temporal alignment / pure modules
+
+**Jeff**
+- REVIEW china office recording
+- DONE pointlio <3
+- TODO fastlio
+- TODO pgo will save us
+- TODO g1 simplenav
+- REVIEW rerun web stuff
+- MEET mid360 go2 recording modules / Krishna helps with testing potentially
   
 **Paul**
-- REVIEW Extracting connections to separate modules (testing PR) (IVAN PLZ REVIEW - redoing this)
+- DELAYED Extracting connections to separate modules
 
 - ONGOING antim labs ping-pong
   help us with antim labs review! :)
   Ivan Review and let's merge it
-
-- TODO Zenoh <3
-  Chat about this with Ivan offline
-
-Agent Stuff
-
-- connection module hot reloading
-  Probably connection.py needs to retry connection as it's flakey
-  
-- DONE parallel/serial skill exec PR
-
-- DONE nav skills long running updates for tasks
-
-- DONE for virtualbox full installation
-  
-- TODO fix lidar plz stash
-
-  Ask the robot to look at itself in the mirror, implement API for color change
-
-  Ask the robot to control the front light
-
-  Ask the claude to implement battery charge state
-
-**Stash**
-- agent harness chat?
+- REVIEW Zenoh - Dan & Ivan test?
+- Agent Stuff harness research
+- TODO fix lidar plz
 
 **Ruthwik**
-
-```python
-ros msgs -> dimos-lcm -> dimos.msgs
-custom_msg -> dimos-lcm
-dimos.msgs.custom.... let's discuss
-```
-
-- REVIEW - Ivan reviews teleop PR
-- TODO Teleop with Stash
-  maybe compare latency to raw UDP/TCP
-- DONE on teleop
-- Three legged unitree
+- ONGOING Ivan reviews teleop PR
+- ONGOING Teleop with Stash
 - TODO teleop data collection? mem2?
 - TODO deploy Dimensional satellite with Mustafa
+- TODO efforts on self-charging
+- TODO data collection for RL
+- SYNC on RL
   
 **Andrew**
-- REVIEW 3D path planning <3
-- TODO raycaster evals :)
-- TODO LoGlo on Go2?
+- TODO review rerun web
+- ONGOING 3D path planning
+- ONGOING raycaster
+- Think about jetson builds
+- Consider M20 connection module in rust
 
 **Ezen & Jakob**
-- TODO done guys are vibing demos
-  
+- DONE built 5 drones
+- Jetson on drone
+- TODO done guys area vibing demos
+
+**Tom/CC** (manip general)
+- DONE 100x manip backend stuff :D
+- TODO bimanual teleop stuff
+- Andrew REVIEW rerun web
+- Ivan REVIEW video stuff
+
