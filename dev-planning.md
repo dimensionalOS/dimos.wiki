@@ -5,118 +5,124 @@ NAV, TELEOP, PHYSICAL CI
 - MEET meet in the morning, review FDE tagged issues, make sure those are delegated
   https://github.com/dimensionalOS/dimos/issues?q=is%3Aissue%20state%3Aopen%20label%3AFDE
   let's quickly meet and review this
-
-- REVIEW go2 stuff
+- DONE go2 stuff
 
 **Krishna**
-- FDE label stuff
+- TODO Booster humanoid integration
 - TODO Hip issue with G1
-- REVIEW Readme task (G1 what's alpha/experimental make it clear in the readme)
+- TODO Teleop demo
 - TODO self charging - figure out go2 nipples <3
+- TODO Readme task (G1 what's alpha/experimental make it clear in the readme)
   
 **Pim** (manip humanoid)
 ACT end of May grabbing boxes off tables
-- MERGE PR Groot policy (ready, sorting comments)
-- TODO PR Reachability
+- DONE PR Groot policy (ready, sorting comments)
+- REVIEW PR Reachability
 
 ```python
 g1.point_to(PoseStamped)
 ```
-- Sim work (we want to load textured meshes)
-- Mustafa & Ivan meet and agree on goals for the meeting & sync with Pim
+- TODO importer for Mujoco ("scene cooking")
   
+**Tom/CC** (manip general)
+- REVIEW bimanual planning
+- MERGE rerun web
+- Ivan REVIEW h264
+
+TODO manip sync, UI facing, blocked by Mustafa a bit
+
 **Sam**
 
-Ivan promises to sync with Sam today
+Stash managing
 
-- Cachex nix build service
-
-- For Ivan make sure his issues are written & he's working on it
-
-- TODO config requirements for teleop guys
-
-- TODO CI cleanup (flakey tests)
-
+- in progress - Cachex nix build service - discuss with sam, pulling out native modules
+- DONE CI cleanup (flakey tests)
+- DONE config requirements for teleop guys
 - TODO ARM CI
-  
 - TODO full CI for installation instructions!
   Run nightly or Main merge?
-  
 - TODO bigger runner for actual heavy/sim tests
   Paul give sample to Sam, mujoco and dimsim
   Run nightly or Main merge?
 
 **Eric**
-- TODO lidar input obstacle avoidance (goal is stairs)
-- TODO (if time) parkour stuff
-- TODO (if time/feel like it) front arm manip control
-- TODO (to wrap up) LCM connection for RL stuff to dimos?
+- TODO Update team, and build a package for RL for go2 (Isaac lab)
+- TODO L1 lidar parsing
+- TODO pointlio on g1
   
 **Ivan**
 
-- TODO bring a lidar from China for Paul
-  can have tom order hardware for paul directly
-
+- TODO livox for Paul
 - TODO Pure modules (transforms)
 - TODO Multi blueprint thing
-- figure out order of galaxia R1 pro, china team integrates rust connection
-- REVIEW merge webrtc transport stuff
 
+- team joins on M20 integration (Potentially Jeff helps here, SF team helps)
+
+- REVIEW merge webrtc transport stuff
+- REVIEW antim labs sim
+- re-REVIEW webrtc transport
+  
 **Mustafa**
-- ONGOING "galaxia stuff"
-- ONGOING trajectory control
+- TEST trajectory control - share with china team
 - TODO manip bimanual, VLA stuff
-- MEET nav/trajectory
+- TODO Booster humanoid integration
+- TODO Random arms integration
+  Reviews etc
+  
+**Andrew**
+- TODO Zenoh rust native modules
+  consider RPC but we need to move dimensional to zenoh rpc first
+- MERGE review rerun web
+- ONGOING 3D path planning
+- ONGOING raycaster
 
 **Dan**
-- MERGE experimental go2 controller
-- TODO Last mile / april tag / charging
-- TODO trajectory, building a labyrinth
-- CANCEL Stream temporal alignment / pure modules
+potentially sync with Mustafa
+- DONE trajectory, building a labyrinth
+- MERGE trajectory
+- ...
 
 **Jeff**
-- REVIEW china office recording
-- DONE pointlio <3
-- TODO fastlio
-- TODO pgo will save us
-- TODO g1 simplenav
-- REVIEW rerun web stuff
+- DONE china office recording
+- DONE pointlio
+- DONE fastlio
+- TODO Iterate on config with SLAM demi god here
+- TODO PGO - discuss
+- TODO m20 integration help
+- TODO send existing spec to #engineering
+- CANCELLED g1 simplenav
+- DONE rerun web stuff
+
 - MEET mid360 go2 recording modules / Krishna helps with testing potentially
   
 **Paul**
-- DELAYED Extracting connections to separate modules
-
-- ONGOING antim labs ping-pong
-  help us with antim labs review! :)
-  Ivan Review and let's merge it
-- REVIEW Zenoh - Dan & Ivan test?
-- Agent Stuff harness research
 - TODO fix lidar plz
+- DELAYED Extracting connections to separate modules
+- MERGE antim labs sim
+- TODO Switch RPC to zenoh
+- TODO Blueprint namespaces
+
+- Agent Stuff harness research, AGENTS team meeting
 
 **Ruthwik**
-- ONGOING Ivan reviews teleop PR
 - ONGOING Teleop with Stash
-- TODO teleop data collection? mem2?
-- TODO deploy Dimensional satellite with Mustafa
-- TODO efforts on self-charging
-- TODO data collection for RL
-- SYNC on RL
+- REVIEW teleop data collection? mem2 - someone should run end to end and confirm
+- Share RL model running PR in #engineering
   
-**Andrew**
-- TODO review rerun web
-- ONGOING 3D path planning
-- ONGOING raycaster
-- Think about jetson builds
-- Consider M20 connection module in rust
-
+**Stash**
+- ONGOING Teleop with Ruthwik
+- MERGE webrtc transport
+- TODO/MERGE Review Sam config for webrtc
+- TODO Upgrade the runners!! more cores (2 cores, github runners have 4)
+  
 **Ezen & Jakob**
-- DONE built 5 drones
-- Jetson on drone
-- TODO done guys area vibing demos
+- MEET drone roadmap meeting
+- TODO 5G connection
+- TODO car tracking demo
+- TODO jetsons on drones
+  
+**Jeffery**
+- perception stuff - lmk, sync with Ivan
+- include in nav meeting
 
-**Tom/CC** (manip general)
-- DONE 100x manip backend stuff :D
-- TODO bimanual teleop stuff
-- Andrew REVIEW rerun web
-- Ivan REVIEW video stuff
 

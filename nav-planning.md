@@ -1,4 +1,16 @@
 
+# Ivan
+Build livox + Jetson GO2 - test Andrew end-to-end kronk-nav3 - test dans trajectory controller
+M20 - dataset
+
+# PGO
+Build livox + Jetson GO2 + PGO - test Andrew end-to-end kronk-nav3 - test dans trajectory controller
+Tune fastlio, pointlio with slam demigod
+
+# Andrew
+- Deploy go2 + livox - andrew map
+- Deploy go2 + 3d planner
+
 # Product targets
 
 ## Walking around SHZ office (premapped)
