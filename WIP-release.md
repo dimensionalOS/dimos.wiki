@@ -8,8 +8,6 @@
 
 160 commits, 17 contributors, 969 files changed.
 
-A new CMU-style navigation stack (`cmu_nav`) replaces the old ROS rosnav: terrain-aware planners, native C++ pose-graph loop closure, and nav blueprints for the G1, the i2rt FlowBase, and the new Alfred base. Mapping gains a Rust voxel ray-tracing mapper with per-voxel normals, relocalization against prebuilt maps, and a 3D multi-level-surface planner. FAST-LIO and the new Point-LIO can record and replay Livox pcaps offline. The G1 gets a GR00T whole-body walking policy. Manipulation gains a Viser visualizer, Pink IK, and structured skill error codes. Teleoperation goes remote over Cloudflare and streams camera into the Quest headset. Foxglove is gone; Rerun is now the only viewer.
-
 ## ⚠️ Breaking Changes
 
 - Foxglove viewer support removed (~15k lines); Rerun is the sole viewer backend. ([#2122](https://github.com/dimensionalOS/dimos/pull/2122))
@@ -21,8 +19,6 @@ A new CMU-style navigation stack (`cmu_nav`) replaces the old ROS rosnav: terrai
 ## ✨ New Features
 
 ### Navigation
-
-The new `cmu_nav` stack is the headline of this release.
 
 - New navigation stack (`cmu_nav`) replacing ROS rosnav: far/local/simple planners, terrain analysis, path follower, native C++ pose-graph optimization, and a movement manager. ([#1791](https://github.com/dimensionalOS/dimos/pull/1791)) by [@jeff-hykin](https://github.com/jeff-hykin)
 - Per-platform nav blueprints: `unitree-g1-nav-simple` raytracing nav for the G1 ([#2327](https://github.com/dimensionalOS/dimos/pull/2327)), the i2rt FlowBase base from WASD teleop to full MID-360 + FastLio2 + click-to-drive ([#2090](https://github.com/dimensionalOS/dimos/pull/2090)), and `alfred-nav` for the new Alfred wheeled base ([#2100](https://github.com/dimensionalOS/dimos/pull/2100)). by [@jeff-hykin](https://github.com/jeff-hykin), [@mustafab0](https://github.com/mustafab0)
