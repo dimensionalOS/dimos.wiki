@@ -6,7 +6,11 @@
 
 ## Highlights
 
+This is the **Go2 Relocalization** release.
+
 160 commits, 17 contributors, 969 files changed.
+
+A Go2 can now build a clean, loop-closed global map from its own recordings and relocalize against it on later runs. A new Rust voxel ray-tracing mapper with per-voxel normals stops moving objects and grazing rays from corrupting the map, so floors, stairs, and slopes stay dense and stable. PGO loop closure reconstructs a full global map in seconds from a sampled slice of memory2 recordings, and a `dimos map` tool builds, inspects, and exports the relocalization pointclouds. At runtime the robot loads a saved map, publishes the `map -> world` transform, and plans on the global costmap, with low-confidence matches filtered out and AprilTag/ArUco markers flowing through the same 3D pipeline as anchors.
 
 ## ⚠️ Breaking Changes
 
