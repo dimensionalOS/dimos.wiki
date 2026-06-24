@@ -13,19 +13,10 @@ A new CMU-style navigation stack (`cmu_nav`) replaces the old ROS rosnav: terrai
 ## ⚠️ Breaking Changes
 
 - Foxglove viewer support removed (~15k lines); Rerun is the sole viewer backend. ([#2122](https://github.com/dimensionalOS/dimos/pull/2122))
-- `nav_stack` renamed to `cmu_nav` -> update imports and config paths. ([#2558](https://github.com/dimensionalOS/dimos/pull/2558))
 - RPyC removed as a transport and dependency. ([#2094](https://github.com/dimensionalOS/dimos/pull/2094))
-- Docker modules removed (`DockerModuleConfig`, `WorkerManagerDocker`); GraspGen now runs as a plain Python module and `PickAndPlace.generate_grasps` raises `NotImplementedError` until Docker returns as a `NativeModule`. ([#2224](https://github.com/dimensionalOS/dimos/pull/2224))
-- Robot catalogue (`RobotConfig`) removed; hardware metadata now comes from a `_hardware.py` factory. ([#2550](https://github.com/dimensionalOS/dimos/pull/2550))
+- Docker modules have been removed. ([#2224](https://github.com/dimensionalOS/dimos/pull/2224))
+- Robot catalogue (`RobotConfig`) removed. Hardware metadata now comes from a `_hardware.py` factory. ([#2550](https://github.com/dimensionalOS/dimos/pull/2550))
 - Manipulation viz config: `visualization_backend` / `visualization_options` replaced by a single `visualization` block (`none` / `meshcat` / `viser`). ([#2475](https://github.com/dimensionalOS/dimos/pull/2475))
-
-## 🚀 Upgrade
-
-```bash
-pip install -U 'dimos[base,unitree,sim]'
-```
-
-Perception ships in the `base` extra again ([#2111](https://github.com/dimensionalOS/dimos/pull/2111)), so you no longer opt into it separately. Add `manipulation`, `mapping`, `drone`, `apriltag`, or `unitree-dds` as needed.
 
 ## ✨ New Features
 
