@@ -97,6 +97,7 @@ The new `cmu_nav` stack is the headline of this release.
 
 - 3D MLS planner builds its graph artifact in ~200 ms on a 2M-voxel map and plans in ~0.28 ms. ([#2310](https://github.com/dimensionalOS/dimos/pull/2310)) by [@aclauer](https://github.com/aclauer)
 - Rust module runtime sped up via separate publish/receive tokio tasks and constant-time routing. ([#2080](https://github.com/dimensionalOS/dimos/pull/2080)) by [@aclauer](https://github.com/aclauer)
+- Removed ~1 GB of unused Python dependencies. ([#2539](https://github.com/dimensionalOS/dimos/pull/2539)) by [@paul-nechifor](https://github.com/paul-nechifor)
 
 ## 🔒 Security
 
