@@ -20,7 +20,6 @@
 
 ### Navigation
 
-- New navigation stack (`cmu_nav`) replacing ROS rosnav: far/local/simple planners, terrain analysis, path follower, native C++ pose-graph optimization, and a movement manager. ([#1791](https://github.com/dimensionalOS/dimos/pull/1791)) by [@jeff-hykin](https://github.com/jeff-hykin)
 - Per-platform nav blueprints: `unitree-g1-nav-simple` raytracing nav for the G1 ([#2327](https://github.com/dimensionalOS/dimos/pull/2327)), the i2rt FlowBase base from WASD teleop to full MID-360 + FastLio2 + click-to-drive ([#2090](https://github.com/dimensionalOS/dimos/pull/2090)), and `alfred-nav` for the new Alfred wheeled base ([#2100](https://github.com/dimensionalOS/dimos/pull/2100)). by [@jeff-hykin](https://github.com/jeff-hykin), [@mustafab0](https://github.com/mustafab0)
 - 3D multi-level-surface (MLS) path planner that places nodes on map surfaces and plans over a cached graph, plus a `path-planner-eval` blueprint to score any planner against synthetic and mesh-derived scenarios. ([#2310](https://github.com/dimensionalOS/dimos/pull/2310), [#2302](https://github.com/dimensionalOS/dimos/pull/2302)) by [@aclauer](https://github.com/aclauer)
 - `vis_throttle` works out of the box and nav logging is much quieter (FastLIO, PGO, A\*). ([#2108](https://github.com/dimensionalOS/dimos/pull/2108), [#2095](https://github.com/dimensionalOS/dimos/pull/2095)) by [@jeff-hykin](https://github.com/jeff-hykin)
