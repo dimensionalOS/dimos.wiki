@@ -21,7 +21,7 @@ uv run pytest -m 'not tool'
 ```bash
 git clone https://github.com/dimensionalOS/dimos.git
 cd dimos
-uv sync --all-extras --no-extra dds --no-extra unitree-dds
+uv sync --all-extras --all-groups --no-extra dds --no-extra unitree-dds
 uv run mypy dimos
 uv run pytest
 uv run pytest -m 'not (tool or mujoco)'
