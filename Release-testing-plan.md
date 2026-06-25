@@ -107,9 +107,6 @@ print(app.skills)
 # Access a module directly.
 app.ReplanningAStarPlanner
 
-# Access a private variable.
-print(app.ReplanningAStarPlanner._planner._safe_goal_clearance)
-
 # Add another module dynamically.
 from dimos.robot.unitree.keyboard_teleop import KeyboardTeleop
 app.run(KeyboardTeleop)
