@@ -1,6 +1,8 @@
 
 # Recording Mid360 + Go2 run
 
+- can we run kronknav in parallel with recording? (so that we have nice bug report if it fails)
+
 TODO
 
 # Testing KronNav on a dataset
