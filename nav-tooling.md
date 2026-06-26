@@ -17,7 +17,7 @@ uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings
 
 # How to Optimize Point-LIO Configs
 
-1. Record mid360 with PCAP enabled, see go2_mid360.md
+1. Record mid360 with PCAP enabled, see the `go2_mid360.md` doc (in dimos)
 2. Use `pcap_to_db.py` to generate alternative lidar/odom outcomes - renders to rerun
 
 ### Pcap to DB
