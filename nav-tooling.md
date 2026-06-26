@@ -35,23 +35,6 @@ generate a global map from this via
 dimos map global --lidar pointlio_lidar --pgo-tol=0 --no-carve
 ```
 
-#### Options
-
-| Flag | Default | Meaning |
-|------|---------|---------|
-| `--pcap` | *(required)* | Livox Mid-360 pcap (a missing path is fetched via `get_data`) |
-| `--db` | `<pcap>.db` | Target memory2 db. Existing → append/align; missing → built from scratch (or fetched via `get_data`) |
-| `--rate` | `1.0` | Replay-speed multiplier |
-| `--odom-freq` | `30.0` | Point-LIO odometry rate (Hz) |
-| `--max-sensor-sec` | `0` (whole pcap) | Stop after N sensor seconds |
-| `--warmup-sec` | `4.0` | Seconds the fake lidar waits before streaming (lets Point-LIO come up) |
-| `--no-rrd` | off | Skip writing the `<db>.rrd` quick-look |
-| `--voxel` | `0.2` | Voxel size (m) for the `.rrd` aggregated map |
-| `--host-ip` | `192.168.1.5` | Host IP (override to run two replays at once) |
-| `--lidar-ip` | `192.168.1.155` | Synthetic lidar IP |
-| `--alias-iface` | `dimos-mid360` | Dummy iface the host/lidar IPs live on |
-| `--no-network-setup` | off | Don't let the module alias the NIC via sudo — you've set up the IPs + routes yourself |
-
 #### MacOS Caveats
 
 The module aliases the synthetic IPs onto `lo0`, which needs sudo. A tty-less
