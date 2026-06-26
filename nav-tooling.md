@@ -22,6 +22,8 @@ uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings
 
 ### Pcap to DB
 
+You can see/edit the default config [here](https://github.com/dimensionalOS/dimos/blob/main/dimos/hardware/sensors/lidar/pointlio/module.py#L66).
+
 ```bash
 python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db --pcap mid360_shake_stairs/mid360_shake_stairs.pcap --db stairs.db
 ```
