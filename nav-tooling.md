@@ -1,5 +1,5 @@
 
-## Testing KronNav on a dataset
+# Testing KronNav on a dataset
 
 build kronknav
  
@@ -12,7 +12,6 @@ run on a dataset
 ```sh
 uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings/china_office_pointlio_sensor.db --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odom
 ```
-
 
 
 # How to Optimize Point-LIO Configs
