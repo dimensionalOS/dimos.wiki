@@ -23,15 +23,8 @@ uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings
 ### Pcap to DB
 
 ```bash
-PCAP_EXAMPLE="mid360_shake_stairs/mid360_shake_stairs.pcap"
-DB="mem2.db"
 
-python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db \
-    --db "$DB" \
-    --pcap "$PCAP_EXAMPLE" \
-    --filter-size-surf 0.15  \
-    --filter-size-map 0.5 \
-    --no-imu-en
+python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db --pcap mid360_shake_stairs/mid360_shake_stairs.pcap --db stairs.db
 
 # ^ should 
 # 1. open up rerun with aggregated map + odom path
