@@ -23,14 +23,13 @@ uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings
 ### Pcap to DB
 
 ```bash
-
 python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db --pcap mid360_shake_stairs/mid360_shake_stairs.pcap --db stairs.db
+```
+will open up rerun with aggregated map + odom path
+create a new db file with the pointlio stream
 
-# ^ should 
-# 1. open up rerun with aggregated map + odom path
-# 2. add pointlio stream to the .db file
-
-# generate a map
+generate a global map from this via
+```
 dimos map global --lidar pointlio_lidar --pgo-tol=0 --no-carve
 ```
 
