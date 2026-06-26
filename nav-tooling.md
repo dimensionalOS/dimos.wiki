@@ -1,4 +1,8 @@
 
+# Recording Mid360 + Go2 run
+
+TODO
+
 # Testing KronNav on a dataset
 
 build kronknav
