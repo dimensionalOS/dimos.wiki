@@ -8,26 +8,35 @@ NAV, TELEOP, PHYSICAL CI
 - DONE go2 stuff
 
 **Krishna**
-- TODO Booster humanoid integration
-- TODO Hip issue with G1
-- TODO Teleop demo
+- PROGRESS Booster humanoid integration
+- PROGRESS Hip issue with G1
+
 - TODO self charging - figure out go2 nipples <3
-- TODO Readme task (G1 what's alpha/experimental make it clear in the readme)
+- TODO One last video for Teleop Demo
+- TODO Teleop Arena for hosted demos
+- TODO Setup NAV testing area
+- TODO staircase testing GO2
+- TODO Assemble go2 dimos package
+
+- DONE Teleop demo
+- DONE Readme task (G1 what's alpha/experimental make it clear in the readme)
+
   
 **Pim** (manip humanoid)
 ACT end of May grabbing boxes off tables
-- DONE PR Groot policy (ready, sorting comments)
-- REVIEW PR Reachability
+- REVIEWED PR Reachability ( addressing comments)
+- REVIEW Scene loading PR
+- TODO Scene Cooking PR
+- TODO lucky engine exploration
 
-```python
-g1.point_to(PoseStamped)
-```
 - TODO importer for Mujoco ("scene cooking")
   
 **Tom/CC** (manip general)
-- REVIEW bimanual planning
-- MERGE rerun web
+- REVIEW bimanual planning (splitting into smaller PRs)
+- MERGE rerun web (yet to be 
 - Ivan REVIEW h264
+- TODO general agentic manipulation benchmarking
+- 
 
 TODO manip sync, UI facing, blocked by Mustafa a bit
 
@@ -44,11 +53,6 @@ Stash managing
 - TODO bigger runner for actual heavy/sim tests
   Paul give sample to Sam, mujoco and dimsim
   Run nightly or Main merge?
-
-**Eric**
-- TODO Update team, and build a package for RL for go2 (Isaac lab)
-- TODO L1 lidar parsing
-- TODO pointlio on g1
   
 **Ivan**
 
@@ -63,18 +67,23 @@ Stash managing
 - re-REVIEW webrtc transport
   
 **Mustafa**
-- TEST trajectory control - share with china team
-- TODO manip bimanual, VLA stuff
+- DONE trajectory control - share with china team
 - TODO Booster humanoid integration
 - TODO Random arms integration
-  Reviews etc
+
+- TODO Control autotune module
+- TODO Control Coordinator cleanup
+- TODO Galaxea visit (Dockerize dimOS)
   
 **Andrew**
-- TODO Zenoh rust native modules
+- WAITING Zenoh rust native modules
   consider RPC but we need to move dimensional to zenoh rpc first
-- MERGE review rerun web
 - ONGOING 3D path planning
-- ONGOING raycaster
+- ONGOING raycaster -  add frontier points
+- TODO Testing with different lidar (M20 testing)
+- TODO Odin integration
+
+- DONE review rerun web
 
 **Dan**
 potentially sync with Mustafa
@@ -96,33 +105,58 @@ potentially sync with Mustafa
 - MEET mid360 go2 recording modules / Krishna helps with testing potentially
   
 **Paul**
-- TODO fix lidar plz
-- DELAYED Extracting connections to separate modules
+- TODO fix lidar plz (unitree lidar) 
+- TODO Zenoh Merge - CI failing needs investigation
+- TODO Switch RPC to zenoh 
 - MERGE antim labs sim
-- TODO Switch RPC to zenoh
 - TODO Blueprint namespaces
+- TODO DimOS release (run a workflow)
 
-- Agent Stuff harness research, AGENTS team meeting
+- Agent Stuff harness research, 
+- MEET AGENTS team meeting
 
 **Ruthwik**
 - ONGOING Teleop with Stash
-- REVIEW teleop data collection? mem2 - someone should run end to end and confirm
-- Share RL model running PR in #engineering
-  
+- TODO Share RL model running PR in #engineering
+- TODO fix hosted teleop issues  
+- TODO fixes with mem2/data prep pipeline
+- TODO visual servoing for manipulation
+- TODO Lucky engine exploration
+
+- DONE teleop data collection? mem2 - someone should run end to end and confirm
+- DONE UI features + hosted teleop Demo
+
 **Stash**
 - ONGOING Teleop with Ruthwik
-- MERGE webrtc transport
-- TODO/MERGE Review Sam config for webrtc
-- TODO Upgrade the runners!! more cores (2 cores, github runners have 4)
-  
+- MERGE webrtc transport (requires rework for transport remappings)
+- TODO Final teleop demo 
+
+- DONE Upgrade the runners!! more cores (2 cores, github runners have 4) 
+- DONE Review Sam config for webrtc
+
 **Ezen & Jakob**
 - MEET drone roadmap meeting
+- TODO Propose spec for (tbd on drone meeting) - Ezen to do more software
 - TODO 5G connection
 - TODO car tracking demo
-- TODO jetsons on drones
+
+- DONE jetsons on drones
   
 **Jeffery**
-- perception stuff - lmk, sync with Ivan
-- include in nav meeting
+- TODO Object registration
+- MEET Ivan for mem2 integration
+- TODO multi view camera scene registration
+
+**Tvisha** 
+- TODO Camera based Pointcloud
+- TODO Integrate with andrewNAV
 
 
+**Eric**
+- TODO Update team, and build a package for RL for go2 (Isaac lab)
+- TODO L1 lidar parsing
+- TODO pointlio on g1
+
+
+**Cancelled**
+- CANCELLED Extracting connections to separate modules
