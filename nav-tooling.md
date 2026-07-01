@@ -8,7 +8,7 @@ I guess we need to store goal placement so that we can replay kronkav exactly?
 
 > **TODO:** can we run IRL kronknav in parallel with recording? (so that we have nice bug report if it fails)
 
-### how to record GO2 + Kronknav
+### how to record GO2 + Kronknav + Dan trajectory
 
 > **TODO:** just 2D go2 lidar/global map + kronknav + Dan trajectory
 
@@ -17,6 +17,8 @@ I guess we need to store goal placement so that we can replay kronkav exactly?
 ## Replay
 
 ### Replay an IRL kronkav execution
+
+we need this to improve the algo, a user can bugreport a bad nav, then we can replay, change the code, improve
 
 > **TODO:** I guess sensor data + point clicks should be enough to reproduce
 
