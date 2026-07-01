@@ -1,24 +1,27 @@
-# Record
-## how to record Mid360 + Go2 + Kronknav + Dan trajectory
+# Nav Tooling
+
+## Record
+
+### how to record Mid360 + Go2 + Kronknav + Dan trajectory
 
 I guess we need to store goal placement so that we can replay kronkav exactly?
 
-TODO can we run IRL kronknav in parallel with recording? (so that we have nice bug report if it fails)
+> **TODO:** can we run IRL kronknav in parallel with recording? (so that we have nice bug report if it fails)
 
-## how to record GO2 + Kronknav
+### how to record GO2 + Kronknav
 
-TODO just 2D go2 lidar/global map + kronknav + Dan trajectory
+> **TODO:** just 2D go2 lidar/global map + kronknav + Dan trajectory
 
 I guess we need to store goal placement so that we can replay kronkav exactly?
 
-# Replay
+## Replay
 
-# Replay an IRL kronkav execution
+### Replay an IRL kronkav execution
 
-TODO I guess sensor data + point clicks should be enough to reproduce
+> **TODO:** I guess sensor data + point clicks should be enough to reproduce
 
-# run kronknav on arbitrary dataset
- 
+### run kronknav on arbitrary dataset
+
 ```sh
 uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/Cargo.toml && uv run maturin develop --uv --release -m dimos/navigation/nav_3d/mls_planner/rust/Cargo.toml
 ```
@@ -27,8 +30,7 @@ uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/Cargo.to
 uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings/china_office_pointlio_sensor.db --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odom
 ```
 
-
-# Point-LIO Tuning
+## Point-LIO Tuning
 
 1. Record mid360 with PCAP enabled, see the `go2_mid360.md` doc (in dimos)
 2. Use `pcap_to_db.py` to generate alternative lidar/odom outcomes - renders to rerun
@@ -63,5 +65,3 @@ sudo route -n add -host 255.255.255.255 -interface lo0
 python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db \
     --pcap "$PCAP" --no-network-setup
 ```
-
-
