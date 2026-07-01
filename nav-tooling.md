@@ -13,6 +13,9 @@ I guess we need to store goal placement so that we can replay kronkav exactly?
 > **TODO:** just 2D go2 lidar/global map + kronknav + Dan trajectory
 
 I guess we need to store goal placement so that we can replay kronkav exactly?
+## Verify
+
+https://github.com/dimensionalOS/dimos/blob/main/dimos/mapping/utils/cli/dataset_validation.md
 
 ## Replay
 
