@@ -5,7 +5,7 @@
 ### how to record Mid360 + Go2 + Kronknav 
 
 ```sh
-# ssh into jetson, ex: ssh dimensional@10.0.0.99
+# ssh into jetson, ex: ssh dimensional@100.112.85.117
 cd dimos
 git checkout andrew/feat/navigation-dev-2
 sudo ip link set lo multicast on
