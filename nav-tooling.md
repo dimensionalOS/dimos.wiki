@@ -2,11 +2,21 @@
 
 ## Record
 
-### how to record Mid360 + Go2 + Kronknav + Dan trajectory
+### how to record Mid360 + Go2 + Kronknav 
 
-I guess we need to store goal placement so that we can replay kronkav exactly?
+```sh
+# ssh into jetson, ex: ssh dimensional@10.0.0.99
+cd dimos
+git checkout andrew/feat/navigation-dev-2
+sudo ip link set lo multicast on
+sudo ip route add 224.0.0.0/4 dev lo
+source .venv/bin/activate
+DIMOS_NAV_RECORD=1 RECORD_PCAP=1 dimos --build-native --rerun-host 0.0.0.0 run unitree-go2-nav-3d
 
-> **TODO:** can we run IRL kronknav in parallel with recording? (so that we have nice bug report if it fails)
+# after being finished recording
+latest_recording="$(ls -dt ~/.local/state/dimos/recordings/*/mem2.db | head -1)"
+uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd "$latest_recording" --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odometry
+```
 
 ### how to record GO2 + Kronknav + Dan trajectory
 
