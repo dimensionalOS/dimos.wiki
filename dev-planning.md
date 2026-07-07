@@ -129,18 +129,18 @@ potentially sync with Mustafa
 **Ruthwik**
 - ONGOING Teleop with Stash
 - TODO Share RL model running PR in #engineering
-- DONE fix hosted teleop issues  
 - TODO fixes with mem2/data prep pipeline
 
-- TODO Lucky engine exploration
-
+- DONE fix hosted teleop issues  
+- DONE Lucky engine exploration
 - DONE teleop data collection? mem2 - someone should run end to end and confirm
 - DONE UI features + hosted teleop Demo
 
 **Stash**
 - ONGOING Teleop with Ruthwik
-- MERGE webrtc transport (requires rework for transport remappings)
+- REVIEW webrtc transport (requires rework for transport remappings)
 - TODO Final teleop demo 
+- TODO Agents Spec + agents meeting (Propose spec of requirements)
 
 - DONE Upgrade the runners!! more cores (2 cores, github runners have 4) 
 - DONE Review Sam config for webrtc
@@ -151,22 +151,15 @@ potentially sync with Mustafa
 - TODO 5G connection
 - TODO car tracking demo
 
-- DONE jetsons on drones
   
 **Jeffery**
-- TODO Object registration
-- MEET Ivan for mem2 integration
+- INPROGRESS WorldBeliefModule + mem2 integration
 - TODO multi view camera scene registration
+- DONE Ivan for mem2 integration
 
 **Tvisha** 
-- TODO Camera based Pointcloud
-- TODO Integrate with andrewNAV
-
-
-**Eric**
-- TODO Update team, and build a package for RL for go2 (Isaac lab)
-- TODO L1 lidar parsing
-- TODO pointlio on g1
+- INPROGRESS Camera based Pointcloud
+- TODO Integrate with KronkNAV
 
 
 **Cancelled**
