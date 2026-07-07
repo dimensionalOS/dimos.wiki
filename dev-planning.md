@@ -113,18 +113,18 @@ potentially sync with Mustafa
 - DONE mid360 go2 recording modules / Krishna helps with testing potentially
 
 **Paul**
-- INPROGRESS fix lidar plz (unitree lidar) - keep grinding
-- MERGED Zenoh Merge - CI failing needs investigation
-- TODO Agent Stuff harness research, 
-- MEET AGENTS team meeting
+- ~~INPROGRESS fix lidar plz (unitree lidar) - keep grinding~~ ( https://linear.app/dimensional/issue/DIM-1142/fix-pauls-unitree-go2-lidar )
+- ~~MERGED Zenoh Merge - CI failing needs investigation~~
+- ~~TODO Agent Stuff harness research,~~ ( https://linear.app/dimensional/issue/DIM-1142/fix-pauls-unitree-go2-lidar )
+- ~~MEET AGENTS team meeting~~
 
-- TODO Needs to check if Zenoh works correctly on Mac
-- TODO Switch RPC to zenoh 
+- ~~TODO Needs to check if Zenoh works correctly on Mac~~ ( https://linear.app/dimensional/issue/DIM-1144/check-if-zenoh-works-correctly-on-mac )
+- ~~TODO Switch RPC to zenoh~~ ( https://linear.app/dimensional/issue/DIM-1144/check-if-zenoh-works-correctly-on-mac )
 
-- REVIEW antim labs sim
-- INPROGRESS Blueprint namespaces
+- ~~REVIEW antim labs sim~~ ( https://linear.app/dimensional/issue/DIM-1146/get-antim-labs-sim-completed )
+- ~~INPROGRESS Blueprint namespaces~~ ( https://github.com/dimensionalOS/dimos/issues/2491 )
 
-- DONE DimOS release (run a workflow)
+- ~~DONE DimOS release (run a workflow)~~
 
 **Ruthwik**
 - ONGOING Teleop with Stash
