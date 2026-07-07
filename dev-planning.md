@@ -25,18 +25,21 @@ NAV, TELEOP, PHYSICAL CI
 **Pim** (manip humanoid)
 ACT end of May grabbing boxes off tables
 - REVIEWED PR Reachability ( addressing comments)
-- REVIEW Scene loading PR
-- TODO Scene Cooking PR
-- TODO lucky engine exploration
+- MERGED Scene loading PR
+- REVIEW Scene Cooking PR
+- DONE lucky engine exploration
+- DONE importer for Mujoco ("scene cooking")
 
-- TODO importer for Mujoco ("scene cooking")
+- TODO Refactoring SIM module
+- TODO Refactor web bridge based on Paul's Web proposal
   
 **Tom/CC** (manip general)
-- REVIEW bimanual planning (splitting into smaller PRs)
-- MERGE rerun web (yet to be 
+- REVIEW bimanual planning (splitting into smaller PRs) [2/6; 4 to go]
+
 - Ivan REVIEW h264
-- TODO general agentic manipulation benchmarking
-- 
+- TODO Validated system by integrating Learning policy with DimOS (Libero)
+- TODO Polish and validate Skill primitives (manipulation)
+- CANCELLED rerun web (yet to be merged - already reviewed)
 
 TODO manip sync, UI facing, blocked by Mustafa a bit
 
@@ -44,9 +47,8 @@ TODO manip sync, UI facing, blocked by Mustafa a bit
 
 Stash managing
 
-- in progress - Cachex nix build service - discuss with sam, pulling out native modules
-- DONE CI cleanup (flakey tests)
-- DONE config requirements for teleop guys
+- DONE - Cachex nix build service - discuss with sam, pulling out native modules
+
 - TODO ARM CI
 - TODO full CI for installation instructions!
   Run nightly or Main merge?
@@ -67,60 +69,69 @@ Stash managing
 - re-REVIEW webrtc transport
   
 **Mustafa**
-- DONE trajectory control - share with china team
-- TODO Booster humanoid integration
-- TODO Random arms integration
+- REVIEW Booster humanoid integration
 
-- TODO Control autotune module
-- TODO Control Coordinator cleanup
-- TODO Galaxea visit (Dockerize dimOS)
+
+- PROGRESS Control autotune module
+- DONE Control Coordinator adapter Registry cleanup
+- TODO Galaxea visit
+- TODO Flowbase self charging setup
+
+- TODO Control Coordinator - Dynamic task addition
+- TODO Random arms integration
   
 **Andrew**
-- WAITING Zenoh rust native modules
+- TODO Zenoh rust native modules
   consider RPC but we need to move dimensional to zenoh rpc first
-- ONGOING 3D path planning
-- ONGOING raycaster -  add frontier points
-- TODO Testing with different lidar (M20 testing)
-- TODO Odin integration
+- TODO Zenoh in C++
+- TODO Fast Test Battery setup
+
+- WAITING Testing with different lidar (M20 testing)
+- INPROGRESS Odin integration
+- INPROGRESS TF in rust
+
+- REVIEW 3D path planning
+- REVIEW raycaster -  add frontier points
 
 - DONE review rerun web
 
 **Dan**
 potentially sync with Mustafa
-- DONE trajectory, building a labyrinth
 - MERGE trajectory
 - ...
 
+- TODO Lebara shield (Obstacle avoidance module)
+- TODO Decide tasks for DAN (Stash/ Ivan/ Paul)
+
 **Jeff**
-- DONE china office recording
-- DONE pointlio
-- DONE fastlio
-- TODO Iterate on config with SLAM demi god here
-- TODO PGO - discuss
-- TODO m20 integration help
-- TODO send existing spec to #engineering
+- REVIEW PGO PR
+- TODO Review Kris web dashboard PR
+
+- DELAYED m20 integration help
 - CANCELLED g1 simplenav
-- DONE rerun web stuff
+- DONE Iterate on config with SLAM demi god here
+- DONE mid360 go2 recording modules / Krishna helps with testing potentially
 
-- MEET mid360 go2 recording modules / Krishna helps with testing potentially
-  
 **Paul**
-- TODO fix lidar plz (unitree lidar) 
-- TODO Zenoh Merge - CI failing needs investigation
-- TODO Switch RPC to zenoh 
-- MERGE antim labs sim
-- TODO Blueprint namespaces
-- TODO DimOS release (run a workflow)
-
-- Agent Stuff harness research, 
+- INPROGRESS fix lidar plz (unitree lidar) - keep grinding
+- MERGED Zenoh Merge - CI failing needs investigation
+- TODO Agent Stuff harness research, 
 - MEET AGENTS team meeting
+
+- TODO Needs to check if Zenoh works correctly on Mac
+- TODO Switch RPC to zenoh 
+
+- REVIEW antim labs sim
+- INPROGRESS Blueprint namespaces
+
+- DONE DimOS release (run a workflow)
 
 **Ruthwik**
 - ONGOING Teleop with Stash
 - TODO Share RL model running PR in #engineering
-- TODO fix hosted teleop issues  
+- DONE fix hosted teleop issues  
 - TODO fixes with mem2/data prep pipeline
-- TODO visual servoing for manipulation
+
 - TODO Lucky engine exploration
 
 - DONE teleop data collection? mem2 - someone should run end to end and confirm
