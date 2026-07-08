@@ -7,7 +7,7 @@
 ```sh
 # ssh into jetson, ex: ssh dimensional@100.112.85.117
 cd dimos
-git checkout andrew/feat/navigation-dev-2
+git checkout main
 sudo ip link set lo multicast on
 sudo ip route add 224.0.0.0/4 dev lo
 source .venv/bin/activate
