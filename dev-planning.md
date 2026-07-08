@@ -115,11 +115,11 @@ potentially sync with Mustafa
 **Paul**
 - ~~INPROGRESS fix lidar plz (unitree lidar) - keep grinding~~ ( https://linear.app/dimensional/issue/DIM-1142/fix-pauls-unitree-go2-lidar )
 - ~~MERGED Zenoh Merge - CI failing needs investigation~~
-- ~~TODO Agent Stuff harness research,~~ ( https://linear.app/dimensional/issue/DIM-1142/fix-pauls-unitree-go2-lidar )
+- ~~TODO Agent Stuff harness research,~~ ( https://linear.app/dimensional/issue/DIM-1143/research-using-pi-as-a-harness )
 - ~~MEET AGENTS team meeting~~
 
 - ~~TODO Needs to check if Zenoh works correctly on Mac~~ ( https://linear.app/dimensional/issue/DIM-1144/check-if-zenoh-works-correctly-on-mac )
-- ~~TODO Switch RPC to zenoh~~ ( https://linear.app/dimensional/issue/DIM-1144/check-if-zenoh-works-correctly-on-mac )
+- ~~TODO Switch RPC to zenoh~~ ( https://linear.app/dimensional/issue/DIM-1145/research-replacing-rpc-with-native-zenoh-rpc )
 
 - ~~REVIEW antim labs sim~~ ( https://linear.app/dimensional/issue/DIM-1146/get-antim-labs-sim-completed )
 - ~~INPROGRESS Blueprint namespaces~~ ( https://linear.app/dimensional/issue/DIM-1012/blueprint-namespaces-proposal-for-multi-embodiment-and-teleop-and )
