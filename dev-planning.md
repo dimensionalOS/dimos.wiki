@@ -122,7 +122,7 @@ potentially sync with Mustafa
 - ~~TODO Switch RPC to zenoh~~ ( https://linear.app/dimensional/issue/DIM-1144/check-if-zenoh-works-correctly-on-mac )
 
 - ~~REVIEW antim labs sim~~ ( https://linear.app/dimensional/issue/DIM-1146/get-antim-labs-sim-completed )
-- ~~INPROGRESS Blueprint namespaces~~ ( https://github.com/dimensionalOS/dimos/issues/2491 )
+- ~~INPROGRESS Blueprint namespaces~~ ( https://linear.app/dimensional/issue/DIM-1012/blueprint-namespaces-proposal-for-multi-embodiment-and-teleop-and )
 
 - ~~DONE DimOS release (run a workflow)~~
 
