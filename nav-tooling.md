@@ -15,7 +15,7 @@ DIMOS_NAV_RECORD=1 RECORD_PCAP=1 dimos --build-native --rerun-host 0.0.0.0 run u
 
 # after being finished recording
 latest_recording="$(ls -dt ~/.local/state/dimos/recordings/*/mem2.db | head -1)"
-uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd "$latest_recording" --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odometry
+uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd "$latest_recording"
 ```
 
 ### how to record GO2 + Kronknav + Dan trajectory
