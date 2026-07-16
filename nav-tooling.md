@@ -4,6 +4,13 @@
 
 ## Record
 
+### Raw lidar
+you can either record raw lidar, just create .pcap file, you can test lio configuration afterwards on this data
+
+
+### Post-lio
+
+
 
 ## Verify
 
@@ -11,13 +18,8 @@ https://github.com/dimensionalOS/dimos/blob/main/dimos/mapping/utils/cli/dataset
 
 ## Replay
 
-### Replay an IRL kronkav execution
 
-we need this to improve the algo, a user can bugreport a bad nav, then we can replay, change the code, improve
-
-> **TODO:** I guess sensor data + point clicks should be enough to reproduce
-
-### run kronknav on arbitrary dataset
+### run 3d nav on arbitrary dataset
 
 ```sh
 uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/Cargo.toml && uv run maturin develop --uv --release -m dimos/navigation/nav_3d/mls_planner/rust/Cargo.toml
@@ -65,16 +67,9 @@ python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db \
 
 ## Specific Platforms
 
-
 ### how to record Mid360 + Go2 + Kronknav 
 
 ```sh
-# ssh into jetson, ex: ssh dimensional@100.112.85.117
-cd dimos
-git checkout main
-sudo ip link set lo multicast on
-sudo ip route add 224.0.0.0/4 dev lo
-source .venv/bin/activate
 DIMOS_NAV_RECORD=1 RECORD_PCAP=1 dimos --build-native --rerun-host 0.0.0.0 run unitree-go2-nav-3d
 
 # after being finished recording
