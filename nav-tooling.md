@@ -21,17 +21,19 @@ https://github.com/dimensionalOS/dimos/blob/main/dimos/mapping/utils/cli/dataset
 
 ### run 3d nav on arbitrary dataset
 
+build
 ```sh
 uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/Cargo.toml && uv run maturin develop --uv --release -m dimos/navigation/nav_3d/mls_planner/rust/Cargo.toml
 ```
 
+run
 ```sh
-uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd ~/recordings/china_office_pointlio_sensor.db --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odometry
+uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd mid360_athens_stairs --robot-height 0.4 --lidar-stream pointlio_lidar --odom-stream pointlio_odometry
 ```
 
 ## Point-LIO Tuning
 
-1. Record mid360 with PCAP enabled, see the `go2_mid360.md` doc (in dimos)
+1. Record mid360 with PCAP enabled (or use tcpdump), see the `go2_mid360.md` doc (in dimos)
 2. Use `pcap_to_db.py` to generate alternative lidar/odom outcomes - renders to rerun
 
 ### Pcap to DB
