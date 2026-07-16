@@ -1,28 +1,10 @@
 # Nav Tooling
 
+`Lidar -> *Lio -> Raycaster -> Mapper -> Navigation`
+
 ## Record
 
-### how to record Mid360 + Go2 + Kronknav 
 
-```sh
-# ssh into jetson, ex: ssh dimensional@100.112.85.117
-cd dimos
-git checkout main
-sudo ip link set lo multicast on
-sudo ip route add 224.0.0.0/4 dev lo
-source .venv/bin/activate
-DIMOS_NAV_RECORD=1 RECORD_PCAP=1 dimos --build-native --rerun-host 0.0.0.0 run unitree-go2-nav-3d
-
-# after being finished recording
-latest_recording="$(ls -dt ~/.local/state/dimos/recordings/*/mem2.db | head -1)"
-uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd "$latest_recording"
-```
-
-### how to record GO2 + Kronknav + Dan trajectory
-
-> **TODO:** just 2D go2 lidar/global map + kronknav + Dan trajectory
-
-I guess we need to store goal placement so that we can replay kronkav exactly?
 ## Verify
 
 https://github.com/dimensionalOS/dimos/blob/main/dimos/mapping/utils/cli/dataset_validation.md
@@ -80,3 +62,28 @@ sudo route -n add -host 255.255.255.255 -interface lo0
 python -m dimos.hardware.sensors.lidar.pointlio.scripts.pcap_to_db \
     --pcap "$PCAP" --no-network-setup
 ```
+
+## Specific Platforms
+
+
+### how to record Mid360 + Go2 + Kronknav 
+
+```sh
+# ssh into jetson, ex: ssh dimensional@100.112.85.117
+cd dimos
+git checkout main
+sudo ip link set lo multicast on
+sudo ip route add 224.0.0.0/4 dev lo
+source .venv/bin/activate
+DIMOS_NAV_RECORD=1 RECORD_PCAP=1 dimos --build-native --rerun-host 0.0.0.0 run unitree-go2-nav-3d
+
+# after being finished recording
+latest_recording="$(ls -dt ~/.local/state/dimos/recordings/*/mem2.db | head -1)"
+uv run python -m dimos.navigation.nav_3d.mls_planner.utils.plan_rrd "$latest_recording"
+```
+
+### how to record GO2 + Kronknav + Dan trajectory
+
+> **TODO:** just 2D go2 lidar/global map + kronknav + Dan trajectory
+
+I guess we need to store goal placement so that we can replay kronkav exactly?
