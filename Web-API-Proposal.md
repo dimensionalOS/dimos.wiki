@@ -30,7 +30,7 @@ The cockpit contains:
 - layout elements (columns and rows)
 - pages (full page panels)
 
-The cockpit is a fully built webapp which can only be configured from the backend. We can't ship local code to a remote site, so the cockpit can only be configured through some config (in the blueprints). (Locally, we may want to allow for custom panels/pages, but in hosted mode we can't allow users to build their own frontend code that we run on our site.)
+The cockpit is a fully built webapp which can only be configured from the backend. We can't ship local code to a remote site, so the cockpit can only be configured through some config (in the blueprints). (Locally, we may want to allow for custom panels/pages, but in hosted mode we can't allow users to build their own frontend code that we run on our site. We can only allow to to customize the interface from pre-built elements.)
 
 The cockpit and relay are built into the `dimos` package, so running from the package should work as well
 
