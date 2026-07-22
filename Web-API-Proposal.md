@@ -179,8 +179,6 @@ What happens when you open the cockpit:
 
 On disconnect the transport reconnects with backoff and re-subscribes. If the manifest changed in the meantime (the robot was restarted with an edited blueprint), the layout remounts.
 
-When you stop the robot, it disconnects. If you edit the blueprint, it loads up the new layout.
-
 ### Subscribing to streams
 
 Panels never talk to the network. We have an intermediary (the channel store) which does this. This is necessary because multiple pannels could be accessing the same channel.
