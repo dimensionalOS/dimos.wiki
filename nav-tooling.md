@@ -23,7 +23,7 @@ https://github.com/dimensionalOS/dimos/blob/main/dimos/mapping/utils/cli/dataset
 
 build
 ```sh
-uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/Cargo.toml && uv run maturin develop --uv --release -m dimos/navigation/nav_3d/mls_planner/rust/Cargo.toml
+uv run maturin develop --uv --release -m dimos/mapping/ray_tracing/rust/py/Cargo.toml && uv run maturin develop --uv --release -m dimos/navigation/nav_3d/mls_planner/rust/py/Cargo.toml
 ```
 
 run
