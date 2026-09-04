@@ -51,6 +51,15 @@ generate a global map from this via
 dimos map global --lidar pointlio_lidar --pgo-tol=0 --no-carve
 ```
 
+## Relocalization
+```
+dimos run relocalize-mid360 --dataset go2_mid360_sf_office_outdoors_2026-05-29 --map-file go2_mid360_sf_office_outdoors_2026-05-29
+dimos run relocalize-mid360 --dataset go2_mid360_china_office_2026-06-12 --map-file go2_mid360_china_office_2026-06-12
+```
+
+china dataset starts in an unmapped area so reloc takes a bit, this is on purpose, test against false positives
+add --skip 60 not to wait
+
 #### MacOS Caveats
 
 The module aliases the synthetic IPs onto `lo0`, which needs sudo. A tty-less
