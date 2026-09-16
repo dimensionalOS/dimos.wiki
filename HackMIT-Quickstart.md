@@ -21,8 +21,8 @@ Example use cases: security patrol, construction-site monitoring.
  
 Follow the OS-specific guide:
  
-- Ubuntu: https://dimensionalos.mintlify.site/installation/ubuntu
-- macOS: https://dimensionalos.mintlify.site/installation/osx
+- Ubuntu: https://github.com/dimensionalOS/dimos/blob/main/docs/installation/ubuntu.md
+- macOS: https://github.com/dimensionalOS/dimos/blob/main/docs/installation/osx.md
 
 You only need the system-dependency install steps on that page - not the rest of the docs site. Everything else you'll actually run is spelled out below.
  
