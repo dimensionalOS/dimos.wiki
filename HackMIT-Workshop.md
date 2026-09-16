@@ -23,6 +23,7 @@ Follow the OS-specific guide:
  
 - Ubuntu: https://dimensionalos.mintlify.site/installation/ubuntu
 - macOS: https://dimensionalos.mintlify.site/installation/osx
+
 You only need the system-dependency install steps on that page - not the rest of the docs site. Everything else you'll actually run is spelled out below.
  
 Then clone and set up the project:
@@ -30,7 +31,7 @@ Then clone and set up the project:
 ```bash
 git clone https://github.com/dimensionalOS/dimos.git
 cd dimos
-uv sync
+uv sync --all-extra
 ```
  
 `uv sync` installs dependencies and drops you into the project's virtual environment automatically. If you're not in the venv afterward, activate it manually:
@@ -49,7 +50,7 @@ This launches:
  
 - **Rerun** - visualization tool (camera, lidar, map)
 - **Mujoco** - physics simulator
-Click **Keyboard Teleop** (bottom-left of the Mujoco window), then drive the Go2:
+Click **Keyboard Teleop** (bottom-right of the rerun window), then drive the Go2:
 WASD - Drive, QE - Strafing
  
 ## 3. Add agentic control (simulation)
@@ -79,14 +80,12 @@ Also worth having open, to see what's happening under the hood:
 - **agentspy** - monitors agent messages and tool calls
 - **lcmspy** - monitors LCM messages (robot's internal comms) in real time
 - **humancli** - interactive terminal for sending messages/prompts to the running agent
-## 5. Bonus demo: OpenYAM (sim only)
- 
-> Demo only - this branch may not be merged in time, so treat it as something we show live rather than something everyone installs.
- 
+## 5. Manipulation: OpenYAM
+  
 ```bash
 dimos --simulation run openyam-agentic
 ```
- 
+
 Shows a Mujoco window you can command through humancli, plus a **viser** view of the arm and obstacles (and/or Rerun for the camera feed).
  
 ## Tool glossary
