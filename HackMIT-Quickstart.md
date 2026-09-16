@@ -98,3 +98,14 @@ Shows a **viser** view of the arm and obstacles (and/or Rerun for the camera fee
 - **agentspy** - monitors agent messages and tool calls
 - **lcmspy** - monitors LCM messages (robot's internal comms) in real time
  
+## Resources
+ 
+- [Manipulation docs](https://github.com/dimensionalOS/dimos/blob/main/docs/capabilities/manipulation/index.md)
+- [Agents / MCP docs](https://github.com/dimensionalOS/dimos/blob/main/docs/capabilities/agents/index.md)
+- [Spatial memory (memory2) docs](https://github.com/dimensionalOS/dimos/blob/main/docs/capabilities/memory/index.md)
+- [Navigation & mapping docs](https://github.com/dimensionalOS/dimos/blob/main/docs/capabilities/navigation/index.md)
+- [CLI reference](https://github.com/dimensionalOS/dimos/blob/main/docs/usage/cli.md)
+- [Blueprints reference](https://github.com/dimensionalOS/dimos/blob/main/docs/usage/blueprints.md)
+- [dimTELE (remote teleop) docs](https://github.com/dimensionalOS/dimos/blob/main/docs/capabilities/teleoperation/hosted.md)
+- [AGENTS.md](https://github.com/dimensionalOS/dimos/blob/main/AGENTS.md) — for pointing your own coding agent (Claude Code, etc.) at dimos
+
