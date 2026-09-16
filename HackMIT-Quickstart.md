@@ -80,13 +80,14 @@ Also worth having open, to see what's happening under the hood:
 - **agentspy** - monitors agent messages and tool calls
 - **lcmspy** - monitors LCM messages (robot's internal comms) in real time
 - **humancli** - interactive terminal for sending messages/prompts to the running agent
-## 5. Manipulation: OpenYAM
+## 5. Manipulation: OpenYAM Hardware
   
 ```bash
-dimos --simulation run openyam-agentic
+dimos can setup can0
+dimos run keyboard-teleop-openyam
 ```
 
-Shows a Mujoco window you can command through humancli, plus a **viser** view of the arm and obstacles (and/or Rerun for the camera feed).
+Shows a **viser** view of the arm and obstacles (and/or Rerun for the camera feed). and Teleop with Keyboard.
  
 ## Tool glossary
  
